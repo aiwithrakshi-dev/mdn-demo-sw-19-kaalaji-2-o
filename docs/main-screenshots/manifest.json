@@ -1,0 +1,72 @@
+[
+  {
+    "file": "docs/main-screenshots/family-app-light-390.png",
+    "source": "docs/screenshots/family-app-light-390.png",
+    "scope": "Original populated route capture, fictional seeded/audit data. Not all states or languages."
+  },
+  {
+    "file": "docs/main-screenshots/family-app-light-1440.png",
+    "source": "docs/screenshots/family-app-light-1440.png",
+    "scope": "Original populated route capture, fictional seeded/audit data. Not all states or languages."
+  },
+  {
+    "file": "docs/main-screenshots/family-app-alerts-light-390.png",
+    "source": "docs/screenshots/family-app-alerts-light-390.png",
+    "scope": "Original populated route capture, fictional seeded/audit data. Not all states or languages."
+  },
+  {
+    "file": "docs/main-screenshots/family-app-alerts-light-1440.png",
+    "source": "docs/screenshots/family-app-alerts-light-1440.png",
+    "scope": "Original populated route capture, fictional seeded/audit data. Not all states or languages."
+  },
+  {
+    "file": "docs/main-screenshots/family-app-checkins-light-1440.png",
+    "source": "docs/screenshots/family-app-checkins-light-1440.png",
+    "scope": "Original populated route capture, fictional seeded/audit data. Not all states or languages."
+  },
+  {
+    "file": "docs/main-screenshots/family-app-medicines-light-1440.png",
+    "source": "docs/screenshots/family-app-medicines-light-1440.png",
+    "scope": "Original populated route capture, fictional seeded/audit data. Not all states or languages."
+  },
+  {
+    "file": "docs/main-screenshots/family-app-needs-light-1440.png",
+    "source": "docs/screenshots/family-app-needs-light-1440.png",
+    "scope": "Original populated route capture, fictional seeded/audit data. Not all states or languages."
+  },
+  {
+    "file": "docs/main-screenshots/family-app-reports-light-1440.png",
+    "source": "docs/screenshots/family-app-reports-light-1440.png",
+    "scope": "Original populated route capture, fictional seeded/audit data. Not all states or languages."
+  },
+  {
+    "file": "docs/main-screenshots/family-app-messages-light-1440.png",
+    "source": "docs/screenshots/family-app-messages-light-1440.png",
+    "scope": "Original populated route capture, fictional seeded/audit data. Not all states or languages."
+  },
+  {
+    "file": "docs/main-screenshots/coordinator-console-light-1440.png",
+    "source": "docs/screenshots/coordinator-console-light-1440.png",
+    "scope": "Original populated route capture, fictional seeded/audit data. Not all states or languages."
+  },
+  {
+    "file": "docs/main-screenshots/vendor-vendor-light-1440.png",
+    "source": "docs/screenshots/vendor-vendor-light-1440.png",
+    "scope": "Original populated route capture, fictional seeded/audit data. Not all states or languages."
+  },
+  {
+    "file": "docs/main-screenshots/admin-admin-light-1440.png",
+    "source": "docs/screenshots/admin-admin-light-1440.png",
+    "scope": "Original populated route capture, fictional seeded/audit data. Not all states or languages."
+  },
+  {
+    "file": "docs/main-screenshots/public-phone-lakshmi-light-390.png",
+    "source": "docs/screenshots/public-phone-lakshmi-light-390.png",
+    "scope": "Original populated route capture, fictional seeded/audit data. Not all states or languages."
+  },
+  {
+    "file": "docs/main-screenshots/public-phone-lakshmi-light-1440.png",
+    "source": "docs/screenshots/public-phone-lakshmi-light-1440.png",
+    "scope": "Original populated route capture, fictional seeded/audit data. Not all states or languages."
+  }
+]

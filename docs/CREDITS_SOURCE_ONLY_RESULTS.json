@@ -1,0 +1,7 @@
+{
+  "generatedAt": "2026-12-07T17:37:04.679Z",
+  "mode": "source-only",
+  "passed": true,
+  "issues": [],
+  "limitation": "Route evidence checks recorded presence, not every contrast/focus/overlap condition. Film evidence must be produced by a real rendered-frame audit; no evidence is synthesized here."
+}

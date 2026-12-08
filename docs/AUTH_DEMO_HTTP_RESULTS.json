@@ -1,0 +1,164 @@
+{
+  "credit": "Kaalaji · Design & developed by mydesignnexus — https://www.mydesignnexus.in/",
+  "generatedAt": "2026-12-07T16:34:45.412Z",
+  "scope": "Bounded route-level HTTP proof for AUTH-01 current-family coordinator versus stale senior coordinator, and AUTH-02 explicit demo-mode anonymous GET allowlist/denials. Not full acceptance or concurrency proof.",
+  "appIsolation": {
+    "auth01": "Actual existing local HTTP listener at 127.0.0.1:3000; new owned family/users/senior only.",
+    "auth02": "Finite in-process Express app with registerRestRoutes; ephemeral 127.0.0.1 listener; per-request DEMO_MODE=true only for the test request, then restored.",
+    "bootstrapStarted": false,
+    "schedulerStarted": false,
+    "residentServerStarted": false,
+    "existingServerRestarted": false,
+    "runtimeConfigurationChanged": false,
+    "publicSimulatorMutationIssued": false,
+    "isolatedServerClosed": true,
+    "originalAuditProcessDemoMode": "unset",
+    "demoModeRestoredToOriginal": true,
+    "actualListenerEnvironmentInspected": false
+  },
+  "currentListenerObservations": {
+    "base": "http://127.0.0.1:3000",
+    "method": "GET only",
+    "publicPreviewStatus": 404,
+    "simulatorLakshmiStatus": 404,
+    "note": "Status-only observations; the existing listener process environment was not read or inferred from these statuses."
+  },
+  "modeChecks": {
+    "isolatedModeOff": {
+      "publicPreviewStatus": 404,
+      "simulatorLakshmiStatus": 404
+    },
+    "isolatedModeOn": {
+      "publicPreviewStatus": 200,
+      "simulatorLakshmiStatus": 200,
+      "unknownSlugStatus": 404,
+      "privateOwnedSlugStatus": 404
+    },
+    "allowedRequestsWereGetOnly": true,
+    "syntheticFixtureRowsMutated": false
+  },
+  "ownedFixture": {
+    "fixturePrefix": "kaalaji-auth-http-a5f6f342ac9e4cf18a",
+    "familyId": "kaalaji-auth-http-a5f6f342ac9e4cf18a",
+    "seniorId": "fc0e086b-6909-4c1c-b959-78e239130c09",
+    "currentCoordinatorOpenId": "kaalaji-auth-http-current-a5f6f342ac9e4cf18a",
+    "staleSeniorCoordinatorOpenId": "kaalaji-auth-http-stale-a5f6f342ac9e4cf18a",
+    "familyAssignmentStayedCurrent": true,
+    "seniorConsentAllFalseAtEnd": true,
+    "seniorUnpausedAtEnd": true,
+    "callRowCountAtEnd": 0,
+    "fixtureRetainedForTraceability": true,
+    "sensitiveFixtureFieldsWereNull": true,
+    "limitation": "Synthetic sensitive fields were empty/null to avoid accessing or depending on encryption secrets; authorization/status behavior is proven, but populated-plaintext non-disclosure is not."
+  },
+  "passed": 22,
+  "failed": 0,
+  "errorType": null,
+  "checks": [
+    {
+      "name": "Owned current coordinator authenticates over local HTTP",
+      "passed": true,
+      "httpStatus": 200
+    },
+    {
+      "name": "Owned stale coordinator authenticates over local HTTP",
+      "passed": true,
+      "httpStatus": 200
+    },
+    {
+      "name": "Owned senior created through the supported coordinator HTTP route",
+      "passed": true,
+      "httpStatus": 201
+    },
+    {
+      "name": "New owned senior starts with all consent scopes disabled",
+      "passed": true
+    },
+    {
+      "name": "Only the owned senior has a stale coordinator ID; family assignment stays current",
+      "passed": true
+    },
+    {
+      "name": "Current coordinator sees owned senior state with family-row coordinator projection",
+      "passed": true,
+      "httpStatus": 200
+    },
+    {
+      "name": "Stale coordinator cannot see the owned senior in family state",
+      "passed": true,
+      "httpStatus": 200
+    },
+    {
+      "name": "Current family coordinator may GET the owned care-profile route",
+      "passed": true,
+      "httpStatus": 200
+    },
+    {
+      "name": "Stale senior.coordinatorId does not authorize care-profile GET",
+      "passed": true,
+      "httpStatus": 404
+    },
+    {
+      "name": "Stale coordinator has a valid step-up session before PATCH denial proof",
+      "passed": true,
+      "httpStatus": 200
+    },
+    {
+      "name": "Stale senior.coordinatorId does not authorize care-profile PATCH after step-up",
+      "passed": true,
+      "httpStatus": 404
+    },
+    {
+      "name": "Denied stale PATCH leaves the owned sensitive profile unchanged",
+      "passed": true,
+      "httpStatus": 200
+    },
+    {
+      "name": "Isolated actual REST route hides preview with DEMO_MODE unset",
+      "passed": true,
+      "httpStatus": 404
+    },
+    {
+      "name": "Isolated actual REST route hides allowlisted simulator with DEMO_MODE unset",
+      "passed": true,
+      "httpStatus": 404
+    },
+    {
+      "name": "Isolated actual REST route serves the anonymous demo preview with DEMO_MODE=true",
+      "passed": true,
+      "httpStatus": 200
+    },
+    {
+      "name": "Isolated actual REST route serves only the allowlisted Lakshmi simulator read anonymously",
+      "passed": true,
+      "httpStatus": 200
+    },
+    {
+      "name": "Unknown public simulator slug remains not found in demo mode",
+      "passed": true,
+      "httpStatus": 404
+    },
+    {
+      "name": "Owned non-public simulator record remains denied to anonymous GET in demo mode",
+      "passed": true,
+      "httpStatus": 404
+    },
+    {
+      "name": "Temporary demo-mode environment is restored after each isolated request",
+      "passed": true
+    },
+    {
+      "name": "Owned family remains assigned to the current coordinator after route checks",
+      "passed": true
+    },
+    {
+      "name": "Owned senior restored to all-consent-disabled, unpaused, with no call rows",
+      "passed": true
+    },
+    {
+      "name": "No login/step-up sessions remain for owned test coordinators",
+      "passed": true
+    }
+  ],
+  "dbPoolClosed": true
+}

@@ -1,0 +1,62 @@
+{
+  "generatedAt": "2026-12-07T16:36:44.925087+00:00",
+  "scope": "Owned fictional fixture HTTP call start/finalization pause and consent guards; no real calls/messages; not a concurrency or full acceptance test",
+  "ownedSeniorId": "6e669c9a-0f78-45f4-82e0-c2e28a4e10d3",
+  "passed": 13,
+  "failed": 0,
+  "errorType": null,
+  "checks": [
+    {
+      "name": "Receipt identifies an owned fictional fixture with consent disabled",
+      "passed": true
+    },
+    {
+      "name": "Temporary explicit test consent is recorded",
+      "passed": true
+    },
+    {
+      "name": "Call can start after explicit test consent",
+      "passed": true
+    },
+    {
+      "name": "Pause is persisted on the owned fixture",
+      "passed": true
+    },
+    {
+      "name": "Call start is blocked during an active pause",
+      "passed": true
+    },
+    {
+      "name": "Call finalization is blocked during an active pause",
+      "passed": true
+    },
+    {
+      "name": "Paused call does not create a check-in",
+      "passed": true
+    },
+    {
+      "name": "Pause is cleared on the owned fixture",
+      "passed": true
+    },
+    {
+      "name": "Second call starts while consent is current",
+      "passed": true
+    },
+    {
+      "name": "Call consent withdrawal is persisted",
+      "passed": true
+    },
+    {
+      "name": "Call finalization is blocked after call consent withdrawal",
+      "passed": true
+    },
+    {
+      "name": "Withdrawn call does not create a check-in",
+      "passed": true
+    },
+    {
+      "name": "Owned fixture restored to all-consent-disabled and unpaused state",
+      "passed": true
+    }
+  ]
+}

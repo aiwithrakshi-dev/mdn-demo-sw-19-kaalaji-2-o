@@ -1,0 +1,10 @@
+{
+  "generatedAt": "2026-12-07T17:32:50.704Z",
+  "mode": "release-evidence",
+  "passed": false,
+  "issues": [
+    "Final film every-second badge/OCR evidence not complete",
+    "Final credited product film not present"
+  ],
+  "limitation": "Route evidence checks recorded presence, not every contrast/focus/overlap condition. Film evidence must be produced by a real rendered-frame audit; no evidence is synthesized here."
+}

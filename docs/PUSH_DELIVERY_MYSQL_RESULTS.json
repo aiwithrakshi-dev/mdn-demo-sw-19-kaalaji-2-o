@@ -1,0 +1,82 @@
+{
+  "generatedAt": "2026-12-07T17:04:16.729Z",
+  "scope": "Bounded managed-MySQL owned-fictional fixture using an injected sender; no provider, device, login, restart, or delivery claim",
+  "credit": "Design & developed by mydesignnexus — https://www.mydesignnexus.in/",
+  "fixture": {
+    "prefix": "push-delivery-be24a1c8",
+    "notificationCount": 5,
+    "jobCount": 10
+  },
+  "providerContacted": false,
+  "passed": 16,
+  "failed": 0,
+  "errorType": null,
+  "cleanupErrors": [],
+  "cleanupComplete": true,
+  "checks": [
+    {
+      "name": "Repeated urgent notification enqueue keeps one in-app row and one durable job per subscription",
+      "passed": true
+    },
+    {
+      "name": "No-subscription recipient retains in-app notification without a push job",
+      "passed": true
+    },
+    {
+      "name": "Provider-acceptance path completes its isolated subscription job",
+      "passed": true
+    },
+    {
+      "name": "Provider acceptance is durable evidence and not a device-delivery claim",
+      "passed": true
+    },
+    {
+      "name": "A subscription already accepted by the provider is not sent again on replay",
+      "passed": true
+    },
+    {
+      "name": "Known temporary provider rejection is durably retryable",
+      "passed": true
+    },
+    {
+      "name": "Retry receipt stores only bounded per-subscription failure metadata",
+      "passed": true
+    },
+    {
+      "name": "Persisted retry state can be reclaimed and accepted without retrying other subscriptions",
+      "passed": true
+    },
+    {
+      "name": "Permanent 410 rejection becomes a terminal failure without scheduled retry",
+      "passed": true
+    },
+    {
+      "name": "Permanent rejection is retained as a distinct subscription outcome",
+      "passed": true
+    },
+    {
+      "name": "Transport exception with unknown provider outcome is not blindly resent",
+      "passed": true
+    },
+    {
+      "name": "Ambiguous exception outcome is stored for reconciliation",
+      "passed": true
+    },
+    {
+      "name": "A removed subscription is terminally skipped without contacting the sender",
+      "passed": true
+    },
+    {
+      "name": "A recovered in-flight attempt becomes unknown rather than being duplicated",
+      "passed": true
+    },
+    {
+      "name": "Acknowledged alert cancels its pending push job before provider dispatch",
+      "passed": true
+    },
+    {
+      "name": "Retry attempts remain bounded by the shared three-attempt queue policy",
+      "passed": true
+    }
+  ]
+}

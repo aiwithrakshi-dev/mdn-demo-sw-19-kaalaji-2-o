@@ -1,0 +1,3026 @@
+{
+  "model": "scribe_v2",
+  "chapters": [
+    {
+      "id": "01-intro",
+      "audio": "audio/01.wav",
+      "model": "scribe_v2",
+      "duration": 13.12,
+      "language": "eng",
+      "text": "Welcome to KalaJi, a friendly call to your parents every day so you know they are okay wherever you are. Care across the distance. No app needed for parents.",
+      "words": [
+        {
+          "word": "Welcome",
+          "start": 0.44,
+          "end": 0.92
+        },
+        {
+          "word": "to",
+          "start": 0.98,
+          "end": 1.1
+        },
+        {
+          "word": "KalaJi,",
+          "start": 1.14,
+          "end": 1.68
+        },
+        {
+          "word": "a",
+          "start": 2.42,
+          "end": 2.46
+        },
+        {
+          "word": "friendly",
+          "start": 2.62,
+          "end": 3.02
+        },
+        {
+          "word": "call",
+          "start": 3.08,
+          "end": 3.34
+        },
+        {
+          "word": "to",
+          "start": 3.4,
+          "end": 3.46
+        },
+        {
+          "word": "your",
+          "start": 3.5,
+          "end": 3.62
+        },
+        {
+          "word": "parents",
+          "start": 3.68,
+          "end": 4.12
+        },
+        {
+          "word": "every",
+          "start": 4.4,
+          "end": 4.82
+        },
+        {
+          "word": "day",
+          "start": 4.88,
+          "end": 5
+        },
+        {
+          "word": "so",
+          "start": 5.56,
+          "end": 5.68
+        },
+        {
+          "word": "you",
+          "start": 5.74,
+          "end": 5.84
+        },
+        {
+          "word": "know",
+          "start": 5.9,
+          "end": 6.08
+        },
+        {
+          "word": "they",
+          "start": 6.14,
+          "end": 6.24
+        },
+        {
+          "word": "are",
+          "start": 6.26,
+          "end": 6.36
+        },
+        {
+          "word": "okay",
+          "start": 6.42,
+          "end": 6.7
+        },
+        {
+          "word": "wherever",
+          "start": 7.14,
+          "end": 7.54
+        },
+        {
+          "word": "you",
+          "start": 7.62,
+          "end": 7.72
+        },
+        {
+          "word": "are.",
+          "start": 7.78,
+          "end": 7.92
+        },
+        {
+          "word": "Care",
+          "start": 8.72,
+          "end": 9
+        },
+        {
+          "word": "across",
+          "start": 9.5,
+          "end": 9.9
+        },
+        {
+          "word": "the",
+          "start": 9.96,
+          "end": 10.04
+        },
+        {
+          "word": "distance.",
+          "start": 10.08,
+          "end": 10.58
+        },
+        {
+          "word": "No",
+          "start": 11.24,
+          "end": 11.48
+        },
+        {
+          "word": "app",
+          "start": 11.56,
+          "end": 11.76
+        },
+        {
+          "word": "needed",
+          "start": 11.82,
+          "end": 12.1
+        },
+        {
+          "word": "for",
+          "start": 12.16,
+          "end": 12.26
+        },
+        {
+          "word": "parents.",
+          "start": 12.32,
+          "end": 12.76
+        }
+      ],
+      "anchors": [
+        {
+          "sentence": "Welcome to Kaalaji.",
+          "start": 0.44,
+          "end": 1.68,
+          "timelineStart": 0.4074074074074074,
+          "timelineEnd": 1.5555555555555554,
+          "audioSpeed": 1.08,
+          "matchedWords": [
+            {
+              "word": "Welcome",
+              "start": 0.44,
+              "end": 0.92
+            },
+            {
+              "word": "to",
+              "start": 0.98,
+              "end": 1.1
+            },
+            {
+              "word": "KalaJi,",
+              "start": 1.14,
+              "end": 1.68
+            }
+          ],
+          "status": "matched"
+        },
+        {
+          "sentence": "A friendly call to your parents every day, so you know they\u2019re okay, wherever you are.",
+          "start": 2.42,
+          "end": 7.92,
+          "timelineStart": 2.2407407407407405,
+          "timelineEnd": 7.333333333333333,
+          "audioSpeed": 1.08,
+          "matchedWords": [
+            {
+              "word": "a",
+              "start": 2.42,
+              "end": 2.46
+            },
+            {
+              "word": "friendly",
+              "start": 2.62,
+              "end": 3.02
+            },
+            {
+              "word": "call",
+              "start": 3.08,
+              "end": 3.34
+            },
+            {
+              "word": "to",
+              "start": 3.4,
+              "end": 3.46
+            },
+            {
+              "word": "your",
+              "start": 3.5,
+              "end": 3.62
+            },
+            {
+              "word": "parents",
+              "start": 3.68,
+              "end": 4.12
+            },
+            {
+              "word": "every",
+              "start": 4.4,
+              "end": 4.82
+            },
+            {
+              "word": "day",
+              "start": 4.88,
+              "end": 5.0
+            },
+            {
+              "word": "so",
+              "start": 5.56,
+              "end": 5.68
+            },
+            {
+              "word": "you",
+              "start": 5.74,
+              "end": 5.84
+            },
+            {
+              "word": "know",
+              "start": 5.9,
+              "end": 6.08
+            },
+            {
+              "word": "they",
+              "start": 6.14,
+              "end": 6.24
+            },
+            {
+              "word": "are",
+              "start": 6.26,
+              "end": 6.36
+            },
+            {
+              "word": "okay",
+              "start": 6.42,
+              "end": 6.7
+            },
+            {
+              "word": "wherever",
+              "start": 7.14,
+              "end": 7.54
+            },
+            {
+              "word": "you",
+              "start": 7.62,
+              "end": 7.72
+            },
+            {
+              "word": "are.",
+              "start": 7.78,
+              "end": 7.92
+            }
+          ],
+          "status": "matched"
+        },
+        {
+          "sentence": "Care, across the distance. No app needed for parents.",
+          "start": 8.72,
+          "end": 12.76,
+          "timelineStart": 8.074074074074074,
+          "timelineEnd": 11.814814814814813,
+          "audioSpeed": 1.08,
+          "matchedWords": [
+            {
+              "word": "Care",
+              "start": 8.72,
+              "end": 9.0
+            },
+            {
+              "word": "across",
+              "start": 9.5,
+              "end": 9.9
+            },
+            {
+              "word": "the",
+              "start": 9.96,
+              "end": 10.04
+            },
+            {
+              "word": "distance.",
+              "start": 10.08,
+              "end": 10.58
+            },
+            {
+              "word": "No",
+              "start": 11.24,
+              "end": 11.48
+            },
+            {
+              "word": "app",
+              "start": 11.56,
+              "end": 11.76
+            },
+            {
+              "word": "needed",
+              "start": 11.82,
+              "end": 12.1
+            },
+            {
+              "word": "for",
+              "start": 12.16,
+              "end": 12.26
+            },
+            {
+              "word": "parents.",
+              "start": 12.32,
+              "end": 12.76
+            }
+          ],
+          "status": "matched"
+        }
+      ],
+      "warnings": [],
+      "retrievedAt": "2026-12-04T09:35:35Z"
+    },
+    {
+      "id": "02-check-in",
+      "audio": "audio/02.wav",
+      "model": "scribe_v2",
+      "duration": 13.76,
+      "language": "eng",
+      "text": "A friendly call every day in Kannada, Hindi, or English. The phone simulator makes no real call. Answer by voice, a sample reply, or keypad with consent first.",
+      "words": [
+        {
+          "word": "A",
+          "start": 0.34,
+          "end": 0.42
+        },
+        {
+          "word": "friendly",
+          "start": 0.52,
+          "end": 0.96
+        },
+        {
+          "word": "call",
+          "start": 1.02,
+          "end": 1.46
+        },
+        {
+          "word": "every",
+          "start": 1.56,
+          "end": 1.88
+        },
+        {
+          "word": "day",
+          "start": 1.94,
+          "end": 2.1
+        },
+        {
+          "word": "in",
+          "start": 2.6,
+          "end": 2.76
+        },
+        {
+          "word": "Kannada,",
+          "start": 2.82,
+          "end": 3.24
+        },
+        {
+          "word": "Hindi,",
+          "start": 3.66,
+          "end": 3.98
+        },
+        {
+          "word": "or",
+          "start": 4.32,
+          "end": 4.42
+        },
+        {
+          "word": "English.",
+          "start": 4.54,
+          "end": 4.94
+        },
+        {
+          "word": "The",
+          "start": 5.62,
+          "end": 5.7
+        },
+        {
+          "word": "phone",
+          "start": 5.74,
+          "end": 6
+        },
+        {
+          "word": "simulator",
+          "start": 6.08,
+          "end": 6.62
+        },
+        {
+          "word": "makes",
+          "start": 6.68,
+          "end": 7
+        },
+        {
+          "word": "no",
+          "start": 7.08,
+          "end": 7.26
+        },
+        {
+          "word": "real",
+          "start": 7.32,
+          "end": 7.56
+        },
+        {
+          "word": "call.",
+          "start": 7.62,
+          "end": 7.86
+        },
+        {
+          "word": "Answer",
+          "start": 8.52,
+          "end": 8.8
+        },
+        {
+          "word": "by",
+          "start": 8.84,
+          "end": 9
+        },
+        {
+          "word": "voice,",
+          "start": 9.06,
+          "end": 9.44
+        },
+        {
+          "word": "a",
+          "start": 9.88,
+          "end": 9.94
+        },
+        {
+          "word": "sample",
+          "start": 10.02,
+          "end": 10.36
+        },
+        {
+          "word": "reply,",
+          "start": 10.42,
+          "end": 10.78
+        },
+        {
+          "word": "or",
+          "start": 11.18,
+          "end": 11.34
+        },
+        {
+          "word": "keypad",
+          "start": 11.4,
+          "end": 11.82
+        },
+        {
+          "word": "with",
+          "start": 12.36,
+          "end": 12.54
+        },
+        {
+          "word": "consent",
+          "start": 12.6,
+          "end": 13.08
+        },
+        {
+          "word": "first.",
+          "start": 13.16,
+          "end": 13.52
+        }
+      ],
+      "anchors": [
+        {
+          "sentence": "A friendly call every day, in Kannada, Hindi or English.",
+          "start": 0.34,
+          "end": 4.94,
+          "timelineStart": 0.3148148148148148,
+          "timelineEnd": 4.574074074074074,
+          "audioSpeed": 1.08,
+          "matchedWords": [
+            {
+              "word": "A",
+              "start": 0.34,
+              "end": 0.42
+            },
+            {
+              "word": "friendly",
+              "start": 0.52,
+              "end": 0.96
+            },
+            {
+              "word": "call",
+              "start": 1.02,
+              "end": 1.46
+            },
+            {
+              "word": "every",
+              "start": 1.56,
+              "end": 1.88
+            },
+            {
+              "word": "day",
+              "start": 1.94,
+              "end": 2.1
+            },
+            {
+              "word": "in",
+              "start": 2.6,
+              "end": 2.76
+            },
+            {
+              "word": "Kannada,",
+              "start": 2.82,
+              "end": 3.24
+            },
+            {
+              "word": "Hindi,",
+              "start": 3.66,
+              "end": 3.98
+            },
+            {
+              "word": "or",
+              "start": 4.32,
+              "end": 4.42
+            },
+            {
+              "word": "English.",
+              "start": 4.54,
+              "end": 4.94
+            }
+          ],
+          "status": "matched"
+        },
+        {
+          "sentence": "The phone simulator makes no real call.",
+          "start": 5.62,
+          "end": 7.86,
+          "timelineStart": 5.203703703703703,
+          "timelineEnd": 7.277777777777778,
+          "audioSpeed": 1.08,
+          "matchedWords": [
+            {
+              "word": "The",
+              "start": 5.62,
+              "end": 5.7
+            },
+            {
+              "word": "phone",
+              "start": 5.74,
+              "end": 6.0
+            },
+            {
+              "word": "simulator",
+              "start": 6.08,
+              "end": 6.62
+            },
+            {
+              "word": "makes",
+              "start": 6.68,
+              "end": 7.0
+            },
+            {
+              "word": "no",
+              "start": 7.08,
+              "end": 7.26
+            },
+            {
+              "word": "real",
+              "start": 7.32,
+              "end": 7.56
+            },
+            {
+              "word": "call.",
+              "start": 7.62,
+              "end": 7.86
+            }
+          ],
+          "status": "matched"
+        },
+        {
+          "sentence": "Answer by voice, a sample reply or keypad, with consent first.",
+          "start": 8.52,
+          "end": 13.52,
+          "timelineStart": 7.888888888888888,
+          "timelineEnd": 12.518518518518517,
+          "audioSpeed": 1.08,
+          "matchedWords": [
+            {
+              "word": "Answer",
+              "start": 8.52,
+              "end": 8.8
+            },
+            {
+              "word": "by",
+              "start": 8.84,
+              "end": 9.0
+            },
+            {
+              "word": "voice,",
+              "start": 9.06,
+              "end": 9.44
+            },
+            {
+              "word": "a",
+              "start": 9.88,
+              "end": 9.94
+            },
+            {
+              "word": "sample",
+              "start": 10.02,
+              "end": 10.36
+            },
+            {
+              "word": "reply,",
+              "start": 10.42,
+              "end": 10.78
+            },
+            {
+              "word": "or",
+              "start": 11.18,
+              "end": 11.34
+            },
+            {
+              "word": "keypad",
+              "start": 11.4,
+              "end": 11.82
+            },
+            {
+              "word": "with",
+              "start": 12.36,
+              "end": 12.54
+            },
+            {
+              "word": "consent",
+              "start": 12.6,
+              "end": 13.08
+            },
+            {
+              "word": "first.",
+              "start": 13.16,
+              "end": 13.52
+            }
+          ],
+          "status": "matched"
+        }
+      ],
+      "warnings": [],
+      "retrievedAt": "2026-12-04T09:35:36Z"
+    },
+    {
+      "id": "03-understood",
+      "audio": "audio/03.wav",
+      "model": "scribe_v2",
+      "duration": 16.2,
+      "language": "eng",
+      "text": "Mood, medicines, and needs noted. Read the conversation and their own words. Meals, sleep, and a message for family. Stay connected. Nothing diagnosed. Your doctor decides",
+      "words": [
+        {
+          "word": "Mood,",
+          "start": 0.52,
+          "end": 0.9
+        },
+        {
+          "word": "medicines,",
+          "start": 1.42,
+          "end": 2.08
+        },
+        {
+          "word": "and",
+          "start": 2.32,
+          "end": 2.5
+        },
+        {
+          "word": "needs",
+          "start": 2.58,
+          "end": 2.96
+        },
+        {
+          "word": "noted.",
+          "start": 3.52,
+          "end": 3.92
+        },
+        {
+          "word": "Read",
+          "start": 4.6,
+          "end": 4.78
+        },
+        {
+          "word": "the",
+          "start": 4.82,
+          "end": 4.88
+        },
+        {
+          "word": "conversation",
+          "start": 4.94,
+          "end": 5.96
+        },
+        {
+          "word": "and",
+          "start": 6.08,
+          "end": 6.46
+        },
+        {
+          "word": "their",
+          "start": 6.52,
+          "end": 6.74
+        },
+        {
+          "word": "own",
+          "start": 6.8,
+          "end": 7
+        },
+        {
+          "word": "words.",
+          "start": 7.06,
+          "end": 7.44
+        },
+        {
+          "word": "Meals,",
+          "start": 8.26,
+          "end": 8.74
+        },
+        {
+          "word": "sleep,",
+          "start": 8.98,
+          "end": 9.38
+        },
+        {
+          "word": "and",
+          "start": 9.9,
+          "end": 10.02
+        },
+        {
+          "word": "a",
+          "start": 10.08,
+          "end": 10.12
+        },
+        {
+          "word": "message",
+          "start": 10.18,
+          "end": 10.54
+        },
+        {
+          "word": "for",
+          "start": 10.58,
+          "end": 10.7
+        },
+        {
+          "word": "family.",
+          "start": 10.8,
+          "end": 11.2
+        },
+        {
+          "word": "Stay",
+          "start": 11.72,
+          "end": 11.92
+        },
+        {
+          "word": "connected.",
+          "start": 12,
+          "end": 12.54
+        },
+        {
+          "word": "Nothing",
+          "start": 13.32,
+          "end": 13.66
+        },
+        {
+          "word": "diagnosed.",
+          "start": 13.72,
+          "end": 14.36
+        },
+        {
+          "word": "Your",
+          "start": 14.88,
+          "end": 15.02
+        },
+        {
+          "word": "doctor",
+          "start": 15.08,
+          "end": 15.4
+        },
+        {
+          "word": "decides",
+          "start": 15.44,
+          "end": 15.98
+        }
+      ],
+      "anchors": [
+        {
+          "sentence": "Mood, medicines and needs, noted.",
+          "start": 0.52,
+          "end": 3.92,
+          "timelineStart": 0.48148148148148145,
+          "timelineEnd": 3.6296296296296293,
+          "audioSpeed": 1.08,
+          "matchedWords": [
+            {
+              "word": "Mood,",
+              "start": 0.52,
+              "end": 0.9
+            },
+            {
+              "word": "medicines,",
+              "start": 1.42,
+              "end": 2.08
+            },
+            {
+              "word": "and",
+              "start": 2.32,
+              "end": 2.5
+            },
+            {
+              "word": "needs",
+              "start": 2.58,
+              "end": 2.96
+            },
+            {
+              "word": "noted.",
+              "start": 3.52,
+              "end": 3.92
+            }
+          ],
+          "status": "matched"
+        },
+        {
+          "sentence": "Read the conversation and their own words.",
+          "start": 4.6,
+          "end": 7.44,
+          "timelineStart": 4.259259259259259,
+          "timelineEnd": 6.888888888888888,
+          "audioSpeed": 1.08,
+          "matchedWords": [
+            {
+              "word": "Read",
+              "start": 4.6,
+              "end": 4.78
+            },
+            {
+              "word": "the",
+              "start": 4.82,
+              "end": 4.88
+            },
+            {
+              "word": "conversation",
+              "start": 4.94,
+              "end": 5.96
+            },
+            {
+              "word": "and",
+              "start": 6.08,
+              "end": 6.46
+            },
+            {
+              "word": "their",
+              "start": 6.52,
+              "end": 6.74
+            },
+            {
+              "word": "own",
+              "start": 6.8,
+              "end": 7.0
+            },
+            {
+              "word": "words.",
+              "start": 7.06,
+              "end": 7.44
+            }
+          ],
+          "status": "matched"
+        },
+        {
+          "sentence": "Meals, sleep and a message for family stay connected.",
+          "start": 8.26,
+          "end": 12.54,
+          "timelineStart": 7.648148148148147,
+          "timelineEnd": 11.611111111111109,
+          "audioSpeed": 1.08,
+          "matchedWords": [
+            {
+              "word": "Meals,",
+              "start": 8.26,
+              "end": 8.74
+            },
+            {
+              "word": "sleep,",
+              "start": 8.98,
+              "end": 9.38
+            },
+            {
+              "word": "and",
+              "start": 9.9,
+              "end": 10.02
+            },
+            {
+              "word": "a",
+              "start": 10.08,
+              "end": 10.12
+            },
+            {
+              "word": "message",
+              "start": 10.18,
+              "end": 10.54
+            },
+            {
+              "word": "for",
+              "start": 10.58,
+              "end": 10.7
+            },
+            {
+              "word": "family.",
+              "start": 10.8,
+              "end": 11.2
+            },
+            {
+              "word": "Stay",
+              "start": 11.72,
+              "end": 11.92
+            },
+            {
+              "word": "connected.",
+              "start": 12.0,
+              "end": 12.54
+            }
+          ],
+          "status": "matched"
+        },
+        {
+          "sentence": "Nothing diagnosed. Your doctor decides.",
+          "start": 13.32,
+          "end": 15.98,
+          "timelineStart": 12.333333333333332,
+          "timelineEnd": 14.796296296296296,
+          "audioSpeed": 1.08,
+          "matchedWords": [
+            {
+              "word": "Nothing",
+              "start": 13.32,
+              "end": 13.66
+            },
+            {
+              "word": "diagnosed.",
+              "start": 13.72,
+              "end": 14.36
+            },
+            {
+              "word": "Your",
+              "start": 14.88,
+              "end": 15.02
+            },
+            {
+              "word": "doctor",
+              "start": 15.08,
+              "end": 15.4
+            },
+            {
+              "word": "decides",
+              "start": 15.44,
+              "end": 15.98
+            }
+          ],
+          "status": "matched"
+        }
+      ],
+      "warnings": [],
+      "retrievedAt": "2026-12-04T09:35:37Z"
+    },
+    {
+      "id": "04-medicines",
+      "audio": "audio/04.wav",
+      "model": "scribe_v2",
+      "duration": 14.88,
+      "language": "eng",
+      "text": "Reminders at the right time. Taken, missed, or unsure, logged. The family records the prescribed medicine. Kalaaji never changes it. See missed doses and a refill reminder",
+      "words": [
+        {
+          "word": "Reminders",
+          "start": 0.36,
+          "end": 1.14
+        },
+        {
+          "word": "at",
+          "start": 1.22,
+          "end": 1.34
+        },
+        {
+          "word": "the",
+          "start": 1.38,
+          "end": 1.44
+        },
+        {
+          "word": "right",
+          "start": 1.52,
+          "end": 1.76
+        },
+        {
+          "word": "time.",
+          "start": 1.82,
+          "end": 2.16
+        },
+        {
+          "word": "Taken,",
+          "start": 2.76,
+          "end": 3.12
+        },
+        {
+          "word": "missed,",
+          "start": 3.74,
+          "end": 4.059
+        },
+        {
+          "word": "or",
+          "start": 4.48,
+          "end": 4.58
+        },
+        {
+          "word": "unsure,",
+          "start": 4.68,
+          "end": 5.1
+        },
+        {
+          "word": "logged.",
+          "start": 5.66,
+          "end": 6.04
+        },
+        {
+          "word": "The",
+          "start": 6.74,
+          "end": 6.82
+        },
+        {
+          "word": "family",
+          "start": 6.9,
+          "end": 7.3
+        },
+        {
+          "word": "records",
+          "start": 7.36,
+          "end": 7.8
+        },
+        {
+          "word": "the",
+          "start": 7.86,
+          "end": 7.92
+        },
+        {
+          "word": "prescribed",
+          "start": 7.96,
+          "end": 8.48
+        },
+        {
+          "word": "medicine.",
+          "start": 8.54,
+          "end": 9
+        },
+        {
+          "word": "Kalaaji",
+          "start": 9.58,
+          "end": 10.1
+        },
+        {
+          "word": "never",
+          "start": 10.28,
+          "end": 10.54
+        },
+        {
+          "word": "changes",
+          "start": 10.6,
+          "end": 11.02
+        },
+        {
+          "word": "it.",
+          "start": 11.08,
+          "end": 11.24
+        },
+        {
+          "word": "See",
+          "start": 11.98,
+          "end": 12.16
+        },
+        {
+          "word": "missed",
+          "start": 12.24,
+          "end": 12.52
+        },
+        {
+          "word": "doses",
+          "start": 12.58,
+          "end": 13.24
+        },
+        {
+          "word": "and",
+          "start": 13.32,
+          "end": 13.44
+        },
+        {
+          "word": "a",
+          "start": 13.5,
+          "end": 13.58
+        },
+        {
+          "word": "refill",
+          "start": 13.66,
+          "end": 13.96
+        },
+        {
+          "word": "reminder",
+          "start": 14,
+          "end": 14.46
+        }
+      ],
+      "anchors": [
+        {
+          "sentence": "Reminders at the right time.",
+          "start": 0.36,
+          "end": 2.16,
+          "timelineStart": 0.3333333333333333,
+          "timelineEnd": 2.0,
+          "audioSpeed": 1.08,
+          "matchedWords": [
+            {
+              "word": "Reminders",
+              "start": 0.36,
+              "end": 1.14
+            },
+            {
+              "word": "at",
+              "start": 1.22,
+              "end": 1.34
+            },
+            {
+              "word": "the",
+              "start": 1.38,
+              "end": 1.44
+            },
+            {
+              "word": "right",
+              "start": 1.52,
+              "end": 1.76
+            },
+            {
+              "word": "time.",
+              "start": 1.82,
+              "end": 2.16
+            }
+          ],
+          "status": "matched"
+        },
+        {
+          "sentence": "Taken, missed or unsure, logged.",
+          "start": 2.76,
+          "end": 6.04,
+          "timelineStart": 2.5555555555555554,
+          "timelineEnd": 5.592592592592593,
+          "audioSpeed": 1.08,
+          "matchedWords": [
+            {
+              "word": "Taken,",
+              "start": 2.76,
+              "end": 3.12
+            },
+            {
+              "word": "missed,",
+              "start": 3.74,
+              "end": 4.059
+            },
+            {
+              "word": "or",
+              "start": 4.48,
+              "end": 4.58
+            },
+            {
+              "word": "unsure,",
+              "start": 4.68,
+              "end": 5.1
+            },
+            {
+              "word": "logged.",
+              "start": 5.66,
+              "end": 6.04
+            }
+          ],
+          "status": "matched"
+        },
+        {
+          "sentence": "The family records the prescribed medicine; Kaalaji never changes it.",
+          "start": 6.74,
+          "end": 11.24,
+          "timelineStart": 6.2407407407407405,
+          "timelineEnd": 10.407407407407407,
+          "audioSpeed": 1.08,
+          "matchedWords": [
+            {
+              "word": "The",
+              "start": 6.74,
+              "end": 6.82
+            },
+            {
+              "word": "family",
+              "start": 6.9,
+              "end": 7.3
+            },
+            {
+              "word": "records",
+              "start": 7.36,
+              "end": 7.8
+            },
+            {
+              "word": "the",
+              "start": 7.86,
+              "end": 7.92
+            },
+            {
+              "word": "prescribed",
+              "start": 7.96,
+              "end": 8.48
+            },
+            {
+              "word": "medicine.",
+              "start": 8.54,
+              "end": 9.0
+            },
+            {
+              "word": "Kalaaji",
+              "start": 9.58,
+              "end": 10.1
+            },
+            {
+              "word": "never",
+              "start": 10.28,
+              "end": 10.54
+            },
+            {
+              "word": "changes",
+              "start": 10.6,
+              "end": 11.02
+            },
+            {
+              "word": "it.",
+              "start": 11.08,
+              "end": 11.24
+            }
+          ],
+          "status": "matched"
+        },
+        {
+          "sentence": "See missed doses and a refill reminder.",
+          "start": 11.98,
+          "end": 14.46,
+          "timelineStart": 11.092592592592592,
+          "timelineEnd": 13.38888888888889,
+          "audioSpeed": 1.08,
+          "matchedWords": [
+            {
+              "word": "See",
+              "start": 11.98,
+              "end": 12.16
+            },
+            {
+              "word": "missed",
+              "start": 12.24,
+              "end": 12.52
+            },
+            {
+              "word": "doses",
+              "start": 12.58,
+              "end": 13.24
+            },
+            {
+              "word": "and",
+              "start": 13.32,
+              "end": 13.44
+            },
+            {
+              "word": "a",
+              "start": 13.5,
+              "end": 13.58
+            },
+            {
+              "word": "refill",
+              "start": 13.66,
+              "end": 13.96
+            },
+            {
+              "word": "reminder",
+              "start": 14.0,
+              "end": 14.46
+            }
+          ],
+          "status": "matched"
+        }
+      ],
+      "warnings": [],
+      "retrievedAt": "2026-12-04T09:35:37Z"
+    },
+    {
+      "id": "05-alerts",
+      "audio": "audio/05.wav",
+      "model": "scribe_v2",
+      "duration": 16.24,
+      "language": "eng",
+      "text": "When something's wrong, someone knows. A concern reaches family and coordinator. Urgent alerts escalate until acknowledged with a person's resolution note. Not an emergency service. Call 112.",
+      "words": [
+        {
+          "word": "When",
+          "start": 0.36,
+          "end": 0.54
+        },
+        {
+          "word": "something's",
+          "start": 0.62,
+          "end": 1.14
+        },
+        {
+          "word": "wrong,",
+          "start": 1.16,
+          "end": 1.58
+        },
+        {
+          "word": "someone",
+          "start": 2.16,
+          "end": 2.66
+        },
+        {
+          "word": "knows.",
+          "start": 2.7,
+          "end": 3.08
+        },
+        {
+          "word": "A",
+          "start": 3.74,
+          "end": 3.8
+        },
+        {
+          "word": "concern",
+          "start": 3.86,
+          "end": 4.44
+        },
+        {
+          "word": "reaches",
+          "start": 4.52,
+          "end": 4.92
+        },
+        {
+          "word": "family",
+          "start": 5,
+          "end": 5.58
+        },
+        {
+          "word": "and",
+          "start": 5.68,
+          "end": 5.86
+        },
+        {
+          "word": "coordinator.",
+          "start": 5.92,
+          "end": 6.58
+        },
+        {
+          "word": "Urgent",
+          "start": 7.42,
+          "end": 7.74
+        },
+        {
+          "word": "alerts",
+          "start": 7.82,
+          "end": 8.3
+        },
+        {
+          "word": "escalate",
+          "start": 8.4,
+          "end": 9.02
+        },
+        {
+          "word": "until",
+          "start": 9.1,
+          "end": 9.44
+        },
+        {
+          "word": "acknowledged",
+          "start": 9.48,
+          "end": 10.12
+        },
+        {
+          "word": "with",
+          "start": 10.62,
+          "end": 10.74
+        },
+        {
+          "word": "a",
+          "start": 10.78,
+          "end": 10.82
+        },
+        {
+          "word": "person's",
+          "start": 10.88,
+          "end": 11.32
+        },
+        {
+          "word": "resolution",
+          "start": 11.36,
+          "end": 11.98
+        },
+        {
+          "word": "note.",
+          "start": 12.04,
+          "end": 12.28
+        },
+        {
+          "word": "Not",
+          "start": 13.04,
+          "end": 13.22
+        },
+        {
+          "word": "an",
+          "start": 13.26,
+          "end": 13.34
+        },
+        {
+          "word": "emergency",
+          "start": 13.38,
+          "end": 13.9
+        },
+        {
+          "word": "service.",
+          "start": 13.98,
+          "end": 14.34
+        },
+        {
+          "word": "Call",
+          "start": 14.8,
+          "end": 15.08
+        },
+        {
+          "word": "112.",
+          "start": 15.38,
+          "end": 15.94
+        }
+      ],
+      "anchors": [
+        {
+          "sentence": "When something\u2019s wrong, someone knows.",
+          "start": 0.36,
+          "end": 3.08,
+          "timelineStart": 0.3333333333333333,
+          "timelineEnd": 2.8518518518518516,
+          "audioSpeed": 1.08,
+          "matchedWords": [
+            {
+              "word": "When",
+              "start": 0.36,
+              "end": 0.54
+            },
+            {
+              "word": "something's",
+              "start": 0.62,
+              "end": 1.14
+            },
+            {
+              "word": "wrong,",
+              "start": 1.16,
+              "end": 1.58
+            },
+            {
+              "word": "someone",
+              "start": 2.16,
+              "end": 2.66
+            },
+            {
+              "word": "knows.",
+              "start": 2.7,
+              "end": 3.08
+            }
+          ],
+          "status": "matched"
+        },
+        {
+          "sentence": "A concern reaches family and coordinator.",
+          "start": 3.74,
+          "end": 6.58,
+          "timelineStart": 3.462962962962963,
+          "timelineEnd": 6.092592592592593,
+          "audioSpeed": 1.08,
+          "matchedWords": [
+            {
+              "word": "A",
+              "start": 3.74,
+              "end": 3.8
+            },
+            {
+              "word": "concern",
+              "start": 3.86,
+              "end": 4.44
+            },
+            {
+              "word": "reaches",
+              "start": 4.52,
+              "end": 4.92
+            },
+            {
+              "word": "family",
+              "start": 5.0,
+              "end": 5.58
+            },
+            {
+              "word": "and",
+              "start": 5.68,
+              "end": 5.86
+            },
+            {
+              "word": "coordinator.",
+              "start": 5.92,
+              "end": 6.58
+            }
+          ],
+          "status": "matched"
+        },
+        {
+          "sentence": "Urgent alerts escalate until acknowledged, with a person\u2019s resolution note.",
+          "start": 7.42,
+          "end": 12.28,
+          "timelineStart": 6.87037037037037,
+          "timelineEnd": 11.370370370370368,
+          "audioSpeed": 1.08,
+          "matchedWords": [
+            {
+              "word": "Urgent",
+              "start": 7.42,
+              "end": 7.74
+            },
+            {
+              "word": "alerts",
+              "start": 7.82,
+              "end": 8.3
+            },
+            {
+              "word": "escalate",
+              "start": 8.4,
+              "end": 9.02
+            },
+            {
+              "word": "until",
+              "start": 9.1,
+              "end": 9.44
+            },
+            {
+              "word": "acknowledged",
+              "start": 9.48,
+              "end": 10.12
+            },
+            {
+              "word": "with",
+              "start": 10.62,
+              "end": 10.74
+            },
+            {
+              "word": "a",
+              "start": 10.78,
+              "end": 10.82
+            },
+            {
+              "word": "person's",
+              "start": 10.88,
+              "end": 11.32
+            },
+            {
+              "word": "resolution",
+              "start": 11.36,
+              "end": 11.98
+            },
+            {
+              "word": "note.",
+              "start": 12.04,
+              "end": 12.28
+            }
+          ],
+          "status": "matched"
+        },
+        {
+          "sentence": "Not an emergency service: call one one two.",
+          "start": 13.04,
+          "end": 15.94,
+          "timelineStart": 12.074074074074073,
+          "timelineEnd": 14.759259259259258,
+          "audioSpeed": 1.08,
+          "matchedWords": [
+            {
+              "word": "Not",
+              "start": 13.04,
+              "end": 13.22
+            },
+            {
+              "word": "an",
+              "start": 13.26,
+              "end": 13.34
+            },
+            {
+              "word": "emergency",
+              "start": 13.38,
+              "end": 13.9
+            },
+            {
+              "word": "service.",
+              "start": 13.98,
+              "end": 14.34
+            },
+            {
+              "word": "Call",
+              "start": 14.8,
+              "end": 15.08
+            },
+            {
+              "word": "112.",
+              "start": 15.38,
+              "end": 15.94
+            }
+          ],
+          "status": "matched"
+        }
+      ],
+      "warnings": [],
+      "retrievedAt": "2026-12-04T09:35:38Z"
+    },
+    {
+      "id": "06-help-at-home",
+      "audio": "audio/06.wav",
+      "model": "scribe_v2",
+      "duration": 16.12,
+      "language": "eng",
+      "text": "Nurses, labs, and drivers booked. Request help from verified local providers. A coordinator proposes a visit. The vendor accepts and records completion. Pay the provider directly. No online billing",
+      "words": [
+        {
+          "word": "Nurses,",
+          "start": 0.46,
+          "end": 1
+        },
+        {
+          "word": "labs,",
+          "start": 1.62,
+          "end": 2.04
+        },
+        {
+          "word": "and",
+          "start": 2.36,
+          "end": 2.5
+        },
+        {
+          "word": "drivers",
+          "start": 2.54,
+          "end": 3.02
+        },
+        {
+          "word": "booked.",
+          "start": 3.54,
+          "end": 3.84
+        },
+        {
+          "word": "Request",
+          "start": 4.48,
+          "end": 4.96
+        },
+        {
+          "word": "help",
+          "start": 5.04,
+          "end": 5.3
+        },
+        {
+          "word": "from",
+          "start": 5.34,
+          "end": 5.5
+        },
+        {
+          "word": "verified",
+          "start": 5.56,
+          "end": 6.04
+        },
+        {
+          "word": "local",
+          "start": 6.12,
+          "end": 6.4
+        },
+        {
+          "word": "providers.",
+          "start": 6.44,
+          "end": 7.02
+        },
+        {
+          "word": "A",
+          "start": 7.74,
+          "end": 7.8
+        },
+        {
+          "word": "coordinator",
+          "start": 7.9,
+          "end": 8.46
+        },
+        {
+          "word": "proposes",
+          "start": 8.5,
+          "end": 8.98
+        },
+        {
+          "word": "a",
+          "start": 9.04,
+          "end": 9.08
+        },
+        {
+          "word": "visit.",
+          "start": 9.14,
+          "end": 9.48
+        },
+        {
+          "word": "The",
+          "start": 10,
+          "end": 10.08
+        },
+        {
+          "word": "vendor",
+          "start": 10.14,
+          "end": 10.5
+        },
+        {
+          "word": "accepts",
+          "start": 10.6,
+          "end": 11.16
+        },
+        {
+          "word": "and",
+          "start": 11.22,
+          "end": 11.34
+        },
+        {
+          "word": "records",
+          "start": 11.38,
+          "end": 11.78
+        },
+        {
+          "word": "completion.",
+          "start": 11.84,
+          "end": 12.42
+        },
+        {
+          "word": "Pay",
+          "start": 13.06,
+          "end": 13.2
+        },
+        {
+          "word": "the",
+          "start": 13.24,
+          "end": 13.32
+        },
+        {
+          "word": "provider",
+          "start": 13.36,
+          "end": 13.74
+        },
+        {
+          "word": "directly.",
+          "start": 13.8,
+          "end": 14.26
+        },
+        {
+          "word": "No",
+          "start": 14.92,
+          "end": 15.04
+        },
+        {
+          "word": "online",
+          "start": 15.12,
+          "end": 15.48
+        },
+        {
+          "word": "billing",
+          "start": 15.52,
+          "end": 15.8
+        }
+      ],
+      "anchors": [
+        {
+          "sentence": "Nurses, labs and drivers, booked.",
+          "start": 0.46,
+          "end": 3.84,
+          "timelineStart": 0.42592592592592593,
+          "timelineEnd": 3.5555555555555554,
+          "audioSpeed": 1.08,
+          "matchedWords": [
+            {
+              "word": "Nurses,",
+              "start": 0.46,
+              "end": 1.0
+            },
+            {
+              "word": "labs,",
+              "start": 1.62,
+              "end": 2.04
+            },
+            {
+              "word": "and",
+              "start": 2.36,
+              "end": 2.5
+            },
+            {
+              "word": "drivers",
+              "start": 2.54,
+              "end": 3.02
+            },
+            {
+              "word": "booked.",
+              "start": 3.54,
+              "end": 3.84
+            }
+          ],
+          "status": "matched"
+        },
+        {
+          "sentence": "Request help from verified local providers.",
+          "start": 4.48,
+          "end": 7.02,
+          "timelineStart": 4.148148148148148,
+          "timelineEnd": 6.499999999999999,
+          "audioSpeed": 1.08,
+          "matchedWords": [
+            {
+              "word": "Request",
+              "start": 4.48,
+              "end": 4.96
+            },
+            {
+              "word": "help",
+              "start": 5.04,
+              "end": 5.3
+            },
+            {
+              "word": "from",
+              "start": 5.34,
+              "end": 5.5
+            },
+            {
+              "word": "verified",
+              "start": 5.56,
+              "end": 6.04
+            },
+            {
+              "word": "local",
+              "start": 6.12,
+              "end": 6.4
+            },
+            {
+              "word": "providers.",
+              "start": 6.44,
+              "end": 7.02
+            }
+          ],
+          "status": "matched"
+        },
+        {
+          "sentence": "A coordinator proposes a visit, the vendor accepts and records completion.",
+          "start": 7.74,
+          "end": 12.42,
+          "timelineStart": 7.166666666666666,
+          "timelineEnd": 11.5,
+          "audioSpeed": 1.08,
+          "matchedWords": [
+            {
+              "word": "A",
+              "start": 7.74,
+              "end": 7.8
+            },
+            {
+              "word": "coordinator",
+              "start": 7.9,
+              "end": 8.46
+            },
+            {
+              "word": "proposes",
+              "start": 8.5,
+              "end": 8.98
+            },
+            {
+              "word": "a",
+              "start": 9.04,
+              "end": 9.08
+            },
+            {
+              "word": "visit.",
+              "start": 9.14,
+              "end": 9.48
+            },
+            {
+              "word": "The",
+              "start": 10.0,
+              "end": 10.08
+            },
+            {
+              "word": "vendor",
+              "start": 10.14,
+              "end": 10.5
+            },
+            {
+              "word": "accepts",
+              "start": 10.6,
+              "end": 11.16
+            },
+            {
+              "word": "and",
+              "start": 11.22,
+              "end": 11.34
+            },
+            {
+              "word": "records",
+              "start": 11.38,
+              "end": 11.78
+            },
+            {
+              "word": "completion.",
+              "start": 11.84,
+              "end": 12.42
+            }
+          ],
+          "status": "matched"
+        },
+        {
+          "sentence": "Pay the provider directly. No online billing.",
+          "start": 13.06,
+          "end": 15.8,
+          "timelineStart": 12.092592592592592,
+          "timelineEnd": 14.62962962962963,
+          "audioSpeed": 1.08,
+          "matchedWords": [
+            {
+              "word": "Pay",
+              "start": 13.06,
+              "end": 13.2
+            },
+            {
+              "word": "the",
+              "start": 13.24,
+              "end": 13.32
+            },
+            {
+              "word": "provider",
+              "start": 13.36,
+              "end": 13.74
+            },
+            {
+              "word": "directly.",
+              "start": 13.8,
+              "end": 14.26
+            },
+            {
+              "word": "No",
+              "start": 14.92,
+              "end": 15.04
+            },
+            {
+              "word": "online",
+              "start": 15.12,
+              "end": 15.48
+            },
+            {
+              "word": "billing",
+              "start": 15.52,
+              "end": 15.8
+            }
+          ],
+          "status": "matched"
+        }
+      ],
+      "warnings": [],
+      "retrievedAt": "2026-12-04T09:35:39Z"
+    },
+    {
+      "id": "07-family-app",
+      "audio": "audio/07.wav",
+      "model": "scribe_v2",
+      "duration": 14.4,
+      "language": "eng",
+      "text": "Their day in your time zone. See today, past check-ins, and messages. Your parent decides what's shared and can pause calls. Family members only see what their parent allowed",
+      "words": [
+        {
+          "word": "Their",
+          "start": 0.42,
+          "end": 0.68
+        },
+        {
+          "word": "day",
+          "start": 0.78,
+          "end": 1
+        },
+        {
+          "word": "in",
+          "start": 1.4,
+          "end": 1.58
+        },
+        {
+          "word": "your",
+          "start": 1.66,
+          "end": 1.86
+        },
+        {
+          "word": "time",
+          "start": 1.94,
+          "end": 2.18
+        },
+        {
+          "word": "zone.",
+          "start": 2.28,
+          "end": 2.52
+        },
+        {
+          "word": "See",
+          "start": 3.08,
+          "end": 3.32
+        },
+        {
+          "word": "today,",
+          "start": 3.38,
+          "end": 3.72
+        },
+        {
+          "word": "past",
+          "start": 4.14,
+          "end": 4.42
+        },
+        {
+          "word": "check-ins,",
+          "start": 4.5,
+          "end": 5.04
+        },
+        {
+          "word": "and",
+          "start": 5.38,
+          "end": 5.54
+        },
+        {
+          "word": "messages.",
+          "start": 5.6,
+          "end": 6.14
+        },
+        {
+          "word": "Your",
+          "start": 6.9,
+          "end": 7.06
+        },
+        {
+          "word": "parent",
+          "start": 7.16,
+          "end": 7.5
+        },
+        {
+          "word": "decides",
+          "start": 7.56,
+          "end": 8.039
+        },
+        {
+          "word": "what's",
+          "start": 8.26,
+          "end": 8.58
+        },
+        {
+          "word": "shared",
+          "start": 8.64,
+          "end": 8.94
+        },
+        {
+          "word": "and",
+          "start": 9.4,
+          "end": 9.54
+        },
+        {
+          "word": "can",
+          "start": 9.6,
+          "end": 9.74
+        },
+        {
+          "word": "pause",
+          "start": 9.84,
+          "end": 10.1
+        },
+        {
+          "word": "calls.",
+          "start": 10.18,
+          "end": 10.5
+        },
+        {
+          "word": "Family",
+          "start": 11.12,
+          "end": 11.52
+        },
+        {
+          "word": "members",
+          "start": 11.58,
+          "end": 12
+        },
+        {
+          "word": "only",
+          "start": 12.24,
+          "end": 12.56
+        },
+        {
+          "word": "see",
+          "start": 12.66,
+          "end": 12.86
+        },
+        {
+          "word": "what",
+          "start": 12.92,
+          "end": 13.06
+        },
+        {
+          "word": "their",
+          "start": 13.1,
+          "end": 13.3
+        },
+        {
+          "word": "parent",
+          "start": 13.36,
+          "end": 13.72
+        },
+        {
+          "word": "allowed",
+          "start": 13.78,
+          "end": 14.14
+        }
+      ],
+      "anchors": [
+        {
+          "sentence": "Their day, in your time zone.",
+          "start": 0.42,
+          "end": 2.52,
+          "timelineStart": 0.38888888888888884,
+          "timelineEnd": 2.333333333333333,
+          "audioSpeed": 1.08,
+          "matchedWords": [
+            {
+              "word": "Their",
+              "start": 0.42,
+              "end": 0.68
+            },
+            {
+              "word": "day",
+              "start": 0.78,
+              "end": 1.0
+            },
+            {
+              "word": "in",
+              "start": 1.4,
+              "end": 1.58
+            },
+            {
+              "word": "your",
+              "start": 1.66,
+              "end": 1.86
+            },
+            {
+              "word": "time",
+              "start": 1.94,
+              "end": 2.18
+            },
+            {
+              "word": "zone.",
+              "start": 2.28,
+              "end": 2.52
+            }
+          ],
+          "status": "matched"
+        },
+        {
+          "sentence": "See today, past check-ins and messages.",
+          "start": 3.08,
+          "end": 6.14,
+          "timelineStart": 2.8518518518518516,
+          "timelineEnd": 5.685185185185184,
+          "audioSpeed": 1.08,
+          "matchedWords": [
+            {
+              "word": "See",
+              "start": 3.08,
+              "end": 3.32
+            },
+            {
+              "word": "today,",
+              "start": 3.38,
+              "end": 3.72
+            },
+            {
+              "word": "past",
+              "start": 4.14,
+              "end": 4.42
+            },
+            {
+              "word": "check-ins,",
+              "start": 4.5,
+              "end": 5.04
+            },
+            {
+              "word": "and",
+              "start": 5.38,
+              "end": 5.54
+            },
+            {
+              "word": "messages.",
+              "start": 5.6,
+              "end": 6.14
+            }
+          ],
+          "status": "matched"
+        },
+        {
+          "sentence": "Your parent decides what\u2019s shared and can pause calls.",
+          "start": 6.9,
+          "end": 10.5,
+          "timelineStart": 6.388888888888888,
+          "timelineEnd": 9.722222222222221,
+          "audioSpeed": 1.08,
+          "matchedWords": [
+            {
+              "word": "Your",
+              "start": 6.9,
+              "end": 7.06
+            },
+            {
+              "word": "parent",
+              "start": 7.16,
+              "end": 7.5
+            },
+            {
+              "word": "decides",
+              "start": 7.56,
+              "end": 8.039
+            },
+            {
+              "word": "what's",
+              "start": 8.26,
+              "end": 8.58
+            },
+            {
+              "word": "shared",
+              "start": 8.64,
+              "end": 8.94
+            },
+            {
+              "word": "and",
+              "start": 9.4,
+              "end": 9.54
+            },
+            {
+              "word": "can",
+              "start": 9.6,
+              "end": 9.74
+            },
+            {
+              "word": "pause",
+              "start": 9.84,
+              "end": 10.1
+            },
+            {
+              "word": "calls.",
+              "start": 10.18,
+              "end": 10.5
+            }
+          ],
+          "status": "matched"
+        },
+        {
+          "sentence": "Family members only see what their parent allowed.",
+          "start": 11.12,
+          "end": 14.14,
+          "timelineStart": 10.296296296296294,
+          "timelineEnd": 13.092592592592592,
+          "audioSpeed": 1.08,
+          "matchedWords": [
+            {
+              "word": "Family",
+              "start": 11.12,
+              "end": 11.52
+            },
+            {
+              "word": "members",
+              "start": 11.58,
+              "end": 12.0
+            },
+            {
+              "word": "only",
+              "start": 12.24,
+              "end": 12.56
+            },
+            {
+              "word": "see",
+              "start": 12.66,
+              "end": 12.86
+            },
+            {
+              "word": "what",
+              "start": 12.92,
+              "end": 13.06
+            },
+            {
+              "word": "their",
+              "start": 13.1,
+              "end": 13.3
+            },
+            {
+              "word": "parent",
+              "start": 13.36,
+              "end": 13.72
+            },
+            {
+              "word": "allowed",
+              "start": 13.78,
+              "end": 14.14
+            }
+          ],
+          "status": "matched"
+        }
+      ],
+      "warnings": [],
+      "retrievedAt": "2026-12-04T09:35:40Z"
+    },
+    {
+      "id": "08-weekly-report",
+      "audio": "audio/08.wav",
+      "model": "scribe_v2",
+      "duration": 17.52,
+      "language": "eng",
+      "text": "A calm summary every Sunday. Calls, medicines, care visits, and coordinator notes together in a weekly report and PDF. A real coordinator watches over. Fictional families make the demo safe to explore",
+      "words": [
+        {
+          "word": "A",
+          "start": 0.34,
+          "end": 0.48
+        },
+        {
+          "word": "calm",
+          "start": 0.58,
+          "end": 1.02
+        },
+        {
+          "word": "summary",
+          "start": 1.12,
+          "end": 1.76
+        },
+        {
+          "word": "every",
+          "start": 1.88,
+          "end": 2.16
+        },
+        {
+          "word": "Sunday.",
+          "start": 2.24,
+          "end": 2.6
+        },
+        {
+          "word": "Calls,",
+          "start": 3.62,
+          "end": 4.14
+        },
+        {
+          "word": "medicines,",
+          "start": 4.66,
+          "end": 5.28
+        },
+        {
+          "word": "care",
+          "start": 5.8,
+          "end": 6
+        },
+        {
+          "word": "visits,",
+          "start": 6.06,
+          "end": 6.42
+        },
+        {
+          "word": "and",
+          "start": 6.88,
+          "end": 7.02
+        },
+        {
+          "word": "coordinator",
+          "start": 7.1,
+          "end": 7.72
+        },
+        {
+          "word": "notes",
+          "start": 7.78,
+          "end": 8.06
+        },
+        {
+          "word": "together",
+          "start": 8.1,
+          "end": 8.66
+        },
+        {
+          "word": "in",
+          "start": 8.74,
+          "end": 8.8
+        },
+        {
+          "word": "a",
+          "start": 8.86,
+          "end": 8.92
+        },
+        {
+          "word": "weekly",
+          "start": 8.98,
+          "end": 9.34
+        },
+        {
+          "word": "report",
+          "start": 9.4,
+          "end": 10.12
+        },
+        {
+          "word": "and",
+          "start": 10.22,
+          "end": 10.44
+        },
+        {
+          "word": "PDF.",
+          "start": 10.5,
+          "end": 10.98
+        },
+        {
+          "word": "A",
+          "start": 11.84,
+          "end": 11.92
+        },
+        {
+          "word": "real",
+          "start": 12.02,
+          "end": 12.26
+        },
+        {
+          "word": "coordinator",
+          "start": 12.34,
+          "end": 12.9
+        },
+        {
+          "word": "watches",
+          "start": 12.96,
+          "end": 13.28
+        },
+        {
+          "word": "over.",
+          "start": 13.36,
+          "end": 13.6
+        },
+        {
+          "word": "Fictional",
+          "start": 14.6,
+          "end": 15.02
+        },
+        {
+          "word": "families",
+          "start": 15.1,
+          "end": 15.58
+        },
+        {
+          "word": "make",
+          "start": 15.66,
+          "end": 15.82
+        },
+        {
+          "word": "the",
+          "start": 15.86,
+          "end": 15.96
+        },
+        {
+          "word": "demo",
+          "start": 16.02,
+          "end": 16.36
+        },
+        {
+          "word": "safe",
+          "start": 16.46,
+          "end": 16.72
+        },
+        {
+          "word": "to",
+          "start": 16.78,
+          "end": 16.86
+        },
+        {
+          "word": "explore",
+          "start": 16.9,
+          "end": 17.36
+        }
+      ],
+      "anchors": [
+        {
+          "sentence": "A calm summary every Sunday.",
+          "start": 0.34,
+          "end": 2.6,
+          "timelineStart": 0.3148148148148148,
+          "timelineEnd": 2.4074074074074074,
+          "audioSpeed": 1.08,
+          "matchedWords": [
+            {
+              "word": "A",
+              "start": 0.34,
+              "end": 0.48
+            },
+            {
+              "word": "calm",
+              "start": 0.58,
+              "end": 1.02
+            },
+            {
+              "word": "summary",
+              "start": 1.12,
+              "end": 1.76
+            },
+            {
+              "word": "every",
+              "start": 1.88,
+              "end": 2.16
+            },
+            {
+              "word": "Sunday.",
+              "start": 2.24,
+              "end": 2.6
+            }
+          ],
+          "status": "matched"
+        },
+        {
+          "sentence": "Calls, medicines, care visits and coordinator notes together in a weekly report and PDF.",
+          "start": 3.62,
+          "end": 10.98,
+          "timelineStart": 3.3518518518518516,
+          "timelineEnd": 10.166666666666666,
+          "audioSpeed": 1.08,
+          "matchedWords": [
+            {
+              "word": "Calls,",
+              "start": 3.62,
+              "end": 4.14
+            },
+            {
+              "word": "medicines,",
+              "start": 4.66,
+              "end": 5.28
+            },
+            {
+              "word": "care",
+              "start": 5.8,
+              "end": 6.0
+            },
+            {
+              "word": "visits,",
+              "start": 6.06,
+              "end": 6.42
+            },
+            {
+              "word": "and",
+              "start": 6.88,
+              "end": 7.02
+            },
+            {
+              "word": "coordinator",
+              "start": 7.1,
+              "end": 7.72
+            },
+            {
+              "word": "notes",
+              "start": 7.78,
+              "end": 8.06
+            },
+            {
+              "word": "together",
+              "start": 8.1,
+              "end": 8.66
+            },
+            {
+              "word": "in",
+              "start": 8.74,
+              "end": 8.8
+            },
+            {
+              "word": "a",
+              "start": 8.86,
+              "end": 8.92
+            },
+            {
+              "word": "weekly",
+              "start": 8.98,
+              "end": 9.34
+            },
+            {
+              "word": "report",
+              "start": 9.4,
+              "end": 10.12
+            },
+            {
+              "word": "and",
+              "start": 10.22,
+              "end": 10.44
+            },
+            {
+              "word": "PDF.",
+              "start": 10.5,
+              "end": 10.98
+            }
+          ],
+          "status": "matched"
+        },
+        {
+          "sentence": "A real coordinator watches over.",
+          "start": 11.84,
+          "end": 13.6,
+          "timelineStart": 10.962962962962962,
+          "timelineEnd": 12.592592592592592,
+          "audioSpeed": 1.08,
+          "matchedWords": [
+            {
+              "word": "A",
+              "start": 11.84,
+              "end": 11.92
+            },
+            {
+              "word": "real",
+              "start": 12.02,
+              "end": 12.26
+            },
+            {
+              "word": "coordinator",
+              "start": 12.34,
+              "end": 12.9
+            },
+            {
+              "word": "watches",
+              "start": 12.96,
+              "end": 13.28
+            },
+            {
+              "word": "over.",
+              "start": 13.36,
+              "end": 13.6
+            }
+          ],
+          "status": "matched"
+        },
+        {
+          "sentence": "Fictional families make the demo safe to explore.",
+          "start": 14.6,
+          "end": 17.36,
+          "timelineStart": 13.518518518518517,
+          "timelineEnd": 16.074074074074073,
+          "audioSpeed": 1.08,
+          "matchedWords": [
+            {
+              "word": "Fictional",
+              "start": 14.6,
+              "end": 15.02
+            },
+            {
+              "word": "families",
+              "start": 15.1,
+              "end": 15.58
+            },
+            {
+              "word": "make",
+              "start": 15.66,
+              "end": 15.82
+            },
+            {
+              "word": "the",
+              "start": 15.86,
+              "end": 15.96
+            },
+            {
+              "word": "demo",
+              "start": 16.02,
+              "end": 16.36
+            },
+            {
+              "word": "safe",
+              "start": 16.46,
+              "end": 16.72
+            },
+            {
+              "word": "to",
+              "start": 16.78,
+              "end": 16.86
+            },
+            {
+              "word": "explore",
+              "start": 16.9,
+              "end": 17.36
+            }
+          ],
+          "status": "matched"
+        }
+      ],
+      "warnings": [],
+      "retrievedAt": "2026-12-04T09:35:41Z"
+    },
+    {
+      "id": "09-outro",
+      "audio": "audio/09.wav",
+      "model": "scribe_v2",
+      "duration": 15.68,
+      "language": "eng",
+      "text": "Far away, never out of touch. Designed and developed by My Design Nexus. Contact us on WhatsApp at +91 8861 241984 to get started free today.",
+      "words": [
+        {
+          "word": "Far",
+          "start": 0.42,
+          "end": 0.72
+        },
+        {
+          "word": "away,",
+          "start": 0.78,
+          "end": 1.04
+        },
+        {
+          "word": "never",
+          "start": 1.68,
+          "end": 1.98
+        },
+        {
+          "word": "out",
+          "start": 2.06,
+          "end": 2.22
+        },
+        {
+          "word": "of",
+          "start": 2.26,
+          "end": 2.38
+        },
+        {
+          "word": "touch.",
+          "start": 2.42,
+          "end": 2.72
+        },
+        {
+          "word": "Designed",
+          "start": 3.56,
+          "end": 4.019
+        },
+        {
+          "word": "and",
+          "start": 4.04,
+          "end": 4.14
+        },
+        {
+          "word": "developed",
+          "start": 4.2,
+          "end": 4.64
+        },
+        {
+          "word": "by",
+          "start": 4.96,
+          "end": 5.12
+        },
+        {
+          "word": "My",
+          "start": 5.2,
+          "end": 5.4
+        },
+        {
+          "word": "Design",
+          "start": 5.44,
+          "end": 5.76
+        },
+        {
+          "word": "Nexus.",
+          "start": 5.82,
+          "end": 6.28
+        },
+        {
+          "word": "Contact",
+          "start": 7.18,
+          "end": 7.62
+        },
+        {
+          "word": "us",
+          "start": 7.7,
+          "end": 7.82
+        },
+        {
+          "word": "on",
+          "start": 7.86,
+          "end": 7.98
+        },
+        {
+          "word": "WhatsApp",
+          "start": 8.039,
+          "end": 8.58
+        },
+        {
+          "word": "at",
+          "start": 8.68,
+          "end": 8.84
+        },
+        {
+          "word": "+91",
+          "start": 9.12,
+          "end": 9.72
+        },
+        {
+          "word": "8861",
+          "start": 10.24,
+          "end": 11.3
+        },
+        {
+          "word": "241984",
+          "start": 11.88,
+          "end": 13.44
+        },
+        {
+          "word": "to",
+          "start": 14,
+          "end": 14.08
+        },
+        {
+          "word": "get",
+          "start": 14.14,
+          "end": 14.32
+        },
+        {
+          "word": "started",
+          "start": 14.4,
+          "end": 14.8
+        },
+        {
+          "word": "free",
+          "start": 14.92,
+          "end": 15.14
+        },
+        {
+          "word": "today.",
+          "start": 15.2,
+          "end": 15.48
+        }
+      ],
+      "anchors": [
+        {
+          "sentence": "Far away. Never out of touch.",
+          "start": 0.42,
+          "end": 2.72,
+          "timelineStart": 0.38888888888888884,
+          "timelineEnd": 2.5185185185185186,
+          "audioSpeed": 1.08,
+          "matchedWords": [
+            {
+              "word": "Far",
+              "start": 0.42,
+              "end": 0.72
+            },
+            {
+              "word": "away,",
+              "start": 0.78,
+              "end": 1.04
+            },
+            {
+              "word": "never",
+              "start": 1.68,
+              "end": 1.98
+            },
+            {
+              "word": "out",
+              "start": 2.06,
+              "end": 2.22
+            },
+            {
+              "word": "of",
+              "start": 2.26,
+              "end": 2.38
+            },
+            {
+              "word": "touch.",
+              "start": 2.42,
+              "end": 2.72
+            }
+          ],
+          "status": "matched"
+        },
+        {
+          "sentence": "Designed and developed by MyDesignNexus.",
+          "start": 3.56,
+          "end": 6.28,
+          "timelineStart": 3.2962962962962963,
+          "timelineEnd": 5.814814814814815,
+          "audioSpeed": 1.08,
+          "matchedWords": [
+            {
+              "word": "Designed",
+              "start": 3.56,
+              "end": 4.019
+            },
+            {
+              "word": "and",
+              "start": 4.04,
+              "end": 4.14
+            },
+            {
+              "word": "developed",
+              "start": 4.2,
+              "end": 4.64
+            },
+            {
+              "word": "by",
+              "start": 4.96,
+              "end": 5.12
+            },
+            {
+              "word": "My",
+              "start": 5.2,
+              "end": 5.4
+            },
+            {
+              "word": "Design",
+              "start": 5.44,
+              "end": 5.76
+            },
+            {
+              "word": "Nexus.",
+              "start": 5.82,
+              "end": 6.28
+            }
+          ],
+          "status": "matched"
+        },
+        {
+          "sentence": "Contact us on WhatsApp at plus nine one, eight eight six one, two four one nine eight four, to get started free today.",
+          "start": 7.18,
+          "end": 15.48,
+          "timelineStart": 6.648148148148147,
+          "timelineEnd": 14.333333333333332,
+          "audioSpeed": 1.08,
+          "matchedWords": [
+            {
+              "word": "Contact",
+              "start": 7.18,
+              "end": 7.62
+            },
+            {
+              "word": "us",
+              "start": 7.7,
+              "end": 7.82
+            },
+            {
+              "word": "on",
+              "start": 7.86,
+              "end": 7.98
+            },
+            {
+              "word": "WhatsApp",
+              "start": 8.039,
+              "end": 8.58
+            },
+            {
+              "word": "at",
+              "start": 8.68,
+              "end": 8.84
+            },
+            {
+              "word": "+91",
+              "start": 9.12,
+              "end": 9.72
+            },
+            {
+              "word": "8861",
+              "start": 10.24,
+              "end": 11.3
+            },
+            {
+              "word": "241984",
+              "start": 11.88,
+              "end": 13.44
+            },
+            {
+              "word": "to",
+              "start": 14.0,
+              "end": 14.08
+            },
+            {
+              "word": "get",
+              "start": 14.14,
+              "end": 14.32
+            },
+            {
+              "word": "started",
+              "start": 14.4,
+              "end": 14.8
+            },
+            {
+              "word": "free",
+              "start": 14.92,
+              "end": 15.14
+            },
+            {
+              "word": "today.",
+              "start": 15.2,
+              "end": 15.48
+            }
+          ],
+          "status": "matched"
+        }
+      ],
+      "warnings": [],
+      "retrievedAt": "2026-12-04T09:35:42Z"
+    }
+  ],
+  "warnings": [],
+  "status": "ready"
+}

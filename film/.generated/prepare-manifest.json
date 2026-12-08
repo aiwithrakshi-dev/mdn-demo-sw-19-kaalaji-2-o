@@ -1,0 +1,9 @@
+{
+  "generatedAt": "2026-12-04T09:37:40.401Z",
+  "timelineStatus": "duration-out-of-range",
+  "duration": 131.704,
+  "fps": 30,
+  "audioSpeed": 1.08,
+  "gapSeconds": 0.5,
+  "note": "Picture rendering intentionally remains a separate --render action after parent audit approval."
+}

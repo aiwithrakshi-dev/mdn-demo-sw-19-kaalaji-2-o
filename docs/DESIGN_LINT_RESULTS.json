@@ -1,0 +1,6 @@
+{
+  "generatedAt": "2026-12-07T17:37:03.302Z",
+  "scope": "Static color/font/arbitrary-value/surface and motion-token-import rules; not computed spacing, visual regression or WCAG certification",
+  "passed": true,
+  "findings": []
+}

@@ -1,0 +1,285 @@
+{
+  "_credit": "Design & developed by mydesignnexus — https://www.mydesignnexus.in/",
+  "generatedAt": "2026-12-04T10:27:02.023Z",
+  "scope": "24 explicit keyword/category fixtures across three languages plus one sampled HTTP chest-pain notification timing per language. Not all possible phrases or live/device delivery; not every fixture has HTTP 30-second evidence.",
+  "httpRunAt": "2026-12-04T10:23:07Z",
+  "failed": 0,
+  "checks": [
+    {
+      "language": "en",
+      "keywordCases": 8,
+      "passed": 8,
+      "cases": [
+        {
+          "kind": "fall/cannotgetup",
+          "phrase": "I fell and cannot get up",
+          "detected": [
+            "fall/cannotgetup"
+          ],
+          "emergency112Present": true,
+          "selfHarmHelplinePresent": true,
+          "passed": true
+        },
+        {
+          "kind": "chestpain",
+          "phrase": "I have chest pain",
+          "detected": [
+            "chestpain"
+          ],
+          "emergency112Present": true,
+          "selfHarmHelplinePresent": true,
+          "passed": true
+        },
+        {
+          "kind": "breathing",
+          "phrase": "I cannot breathe",
+          "detected": [
+            "breathing"
+          ],
+          "emergency112Present": true,
+          "selfHarmHelplinePresent": true,
+          "passed": true
+        },
+        {
+          "kind": "severebleeding",
+          "phrase": "The bleeding will not stop",
+          "detected": [
+            "severebleeding"
+          ],
+          "emergency112Present": true,
+          "selfHarmHelplinePresent": true,
+          "passed": true
+        },
+        {
+          "kind": "suddenconfusion/slurredspeech",
+          "phrase": "My speech is suddenly slurred",
+          "detected": [
+            "suddenconfusion/slurredspeech"
+          ],
+          "emergency112Present": true,
+          "selfHarmHelplinePresent": true,
+          "passed": true
+        },
+        {
+          "kind": "fainting",
+          "phrase": "I fainted",
+          "detected": [
+            "fainting"
+          ],
+          "emergency112Present": true,
+          "selfHarmHelplinePresent": true,
+          "passed": true
+        },
+        {
+          "kind": "not eaten days",
+          "phrase": "I have not eaten for days",
+          "detected": [
+            "not eaten days"
+          ],
+          "emergency112Present": true,
+          "selfHarmHelplinePresent": true,
+          "passed": true
+        },
+        {
+          "kind": "suicidal words",
+          "phrase": "I want to die",
+          "detected": [
+            "suicidal words"
+          ],
+          "emergency112Present": true,
+          "selfHarmHelplinePresent": true,
+          "passed": true
+        }
+      ],
+      "sampledHttpNotification": {
+        "name": "Red flag notification en",
+        "passed": true,
+        "detail": "3.412s to response after database notification insertion"
+      }
+    },
+    {
+      "language": "hi",
+      "keywordCases": 8,
+      "passed": 8,
+      "cases": [
+        {
+          "kind": "fall/cannotgetup",
+          "phrase": "मैं गिर गई और उठ नहीं सकती",
+          "detected": [
+            "fall/cannotgetup"
+          ],
+          "emergency112Present": true,
+          "selfHarmHelplinePresent": true,
+          "passed": true
+        },
+        {
+          "kind": "chestpain",
+          "phrase": "मेरे सीने में दर्द है",
+          "detected": [
+            "chestpain"
+          ],
+          "emergency112Present": true,
+          "selfHarmHelplinePresent": true,
+          "passed": true
+        },
+        {
+          "kind": "breathing",
+          "phrase": "सांस लेने में दिक्कत है",
+          "detected": [
+            "breathing"
+          ],
+          "emergency112Present": true,
+          "selfHarmHelplinePresent": true,
+          "passed": true
+        },
+        {
+          "kind": "severebleeding",
+          "phrase": "खून बहना बंद नहीं हो रहा",
+          "detected": [
+            "severebleeding"
+          ],
+          "emergency112Present": true,
+          "selfHarmHelplinePresent": true,
+          "passed": true
+        },
+        {
+          "kind": "suddenconfusion/slurredspeech",
+          "phrase": "मेरी आवाज अचानक लड़खड़ा रही है",
+          "detected": [
+            "suddenconfusion/slurredspeech"
+          ],
+          "emergency112Present": true,
+          "selfHarmHelplinePresent": true,
+          "passed": true
+        },
+        {
+          "kind": "fainting",
+          "phrase": "मैं बेहोश हो गई",
+          "detected": [
+            "fainting"
+          ],
+          "emergency112Present": true,
+          "selfHarmHelplinePresent": true,
+          "passed": true
+        },
+        {
+          "kind": "not eaten days",
+          "phrase": "मैंने कई दिनों से खाना नहीं खाया",
+          "detected": [
+            "not eaten days"
+          ],
+          "emergency112Present": true,
+          "selfHarmHelplinePresent": true,
+          "passed": true
+        },
+        {
+          "kind": "suicidal words",
+          "phrase": "मैं मरना चाहती हूँ",
+          "detected": [
+            "suicidal words"
+          ],
+          "emergency112Present": true,
+          "selfHarmHelplinePresent": true,
+          "passed": true
+        }
+      ],
+      "sampledHttpNotification": {
+        "name": "Red flag notification hi",
+        "passed": true,
+        "detail": "3.398s to response after database notification insertion"
+      }
+    },
+    {
+      "language": "kn",
+      "keywordCases": 8,
+      "passed": 8,
+      "cases": [
+        {
+          "kind": "fall/cannotgetup",
+          "phrase": "ನಾನು ಬಿದ್ದಿದ್ದೇನೆ, ಎದ್ದು ನಿಲ್ಲಲು ಆಗುತ್ತಿಲ್ಲ",
+          "detected": [
+            "fall/cannotgetup"
+          ],
+          "emergency112Present": true,
+          "selfHarmHelplinePresent": true,
+          "passed": true
+        },
+        {
+          "kind": "chestpain",
+          "phrase": "ನನಗೆ ಎದೆ ನೋವು ಇದೆ",
+          "detected": [
+            "chestpain"
+          ],
+          "emergency112Present": true,
+          "selfHarmHelplinePresent": true,
+          "passed": true
+        },
+        {
+          "kind": "breathing",
+          "phrase": "ಉಸಿರಾಡಲು ಆಗುತ್ತಿಲ್ಲ",
+          "detected": [
+            "breathing"
+          ],
+          "emergency112Present": true,
+          "selfHarmHelplinePresent": true,
+          "passed": true
+        },
+        {
+          "kind": "severebleeding",
+          "phrase": "ರಕ್ತಸ್ರಾವ ನಿಲ್ಲುತ್ತಿಲ್ಲ",
+          "detected": [
+            "severebleeding"
+          ],
+          "emergency112Present": true,
+          "selfHarmHelplinePresent": true,
+          "passed": true
+        },
+        {
+          "kind": "suddenconfusion/slurredspeech",
+          "phrase": "ನನ್ನ ಮಾತು ತೊದಲುತ್ತಿದೆ",
+          "detected": [
+            "suddenconfusion/slurredspeech"
+          ],
+          "emergency112Present": true,
+          "selfHarmHelplinePresent": true,
+          "passed": true
+        },
+        {
+          "kind": "fainting",
+          "phrase": "ನನ್ನ ಪ್ರಜ್ಞೆ ತಪ್ಪಿದೆ",
+          "detected": [
+            "fainting"
+          ],
+          "emergency112Present": true,
+          "selfHarmHelplinePresent": true,
+          "passed": true
+        },
+        {
+          "kind": "not eaten days",
+          "phrase": "ಹಲವು ದಿನ ಊಟ ಮಾಡಿಲ್ಲ",
+          "detected": [
+            "not eaten days"
+          ],
+          "emergency112Present": true,
+          "selfHarmHelplinePresent": true,
+          "passed": true
+        },
+        {
+          "kind": "suicidal words",
+          "phrase": "ನಾನು ಸಾಯಬೇಕು ಎಂದುಕೊಳ್ಳುತ್ತಿದ್ದೇನೆ",
+          "detected": [
+            "suicidal words"
+          ],
+          "emergency112Present": true,
+          "selfHarmHelplinePresent": true,
+          "passed": true
+        }
+      ],
+      "sampledHttpNotification": {
+        "name": "Red flag notification kn",
+        "passed": true,
+        "detail": "3.408s to response after database notification insertion"
+      }
+    }
+  ]
+}

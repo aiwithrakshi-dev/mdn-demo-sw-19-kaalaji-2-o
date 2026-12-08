@@ -1,0 +1,22 @@
+
+> kaalaji@1.0.0 test /home/ubuntu/kaalaji
+> vitest run
+
+
+ RUN  v2.1.9 /home/ubuntu/kaalaji
+
+ ✓ shared/callEngine.test.ts (19 tests) 59ms
+ ✓ server/platform.test.ts (4 tests) 29ms
+ ✓ server/security-races.test.ts (3 tests) 6ms
+ ✓ server/security.test.ts (3 tests) 9ms
+ ✓ server/care.profile.test.ts (4 tests) 15ms
+ ✓ server/push.test.ts (5 tests) 21ms
+ ✓ server/domain/jobs.test.ts (11 tests | 1 skipped) 35ms
+ ✓ shared/passwordPolicy.test.ts (2 tests) 6ms
+ ✓ server/admin.test.ts (3 tests) 21ms
+ ✓ server/domain/jobs-errors.test.ts (2 tests) 4ms
+
+ Test Files  10 passed (10)
+      Tests  55 passed | 1 skipped (56)
+   Start at  10:30:54
+   Duration  2.91s (transform 981ms, setup 0ms, collect 6.33s, tests 205ms, environment 2ms, prepare 1.04s)

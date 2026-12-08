@@ -1,0 +1,31 @@
+
+> kaalaji@1.0.0 build:app /home/ubuntu/kaalaji
+> vite build && esbuild server/_core/index.ts --platform=node --packages=external --bundle --format=esm --outdir=dist
+
+vite v7.3.7 building client environment for production...
+<script src="/api/platform/config.js"> in "/index.html" can't be bundled without type="module" attribute
+transforming...
+✓ 1765 modules transformed.
+rendering chunks...
+computing gzip size...
+../dist/public/api/platform/config.js            0.17 kB
+../dist/public/index.html                        1.65 kB │ gzip:   0.79 kB
+../dist/public/assets/api-SwhIfo_m.css          24.22 kB │ gzip:   4.62 kB
+../dist/public/assets/index-BOTlE6RL.css        30.11 kB │ gzip:   6.95 kB
+../dist/public/assets/useMutation-Bmi4Fsk9.js    2.16 kB │ gzip:   0.95 kB
+../dist/public/assets/api-BbsN3CAJ.js            3.79 kB │ gzip:   1.48 kB
+../dist/public/assets/Auth-CXbvHo6w.js          10.10 kB │ gzip:   3.05 kB
+../dist/public/assets/Phone-BOXNI2fR.js         21.68 kB │ gzip:   6.17 kB
+../dist/public/assets/Workspace-BcgTpRqS.js    201.88 kB │ gzip:  41.92 kB
+../dist/public/assets/index-DLnkTGbm.js        574.72 kB │ gzip: 185.36 kB
+../dist/public/assets/TwoHomes-CW0KLe0a.js     714.21 kB │ gzip: 189.54 kB
+
+(!) Some chunks are larger than 500 kB after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rollupOptions.output.manualChunks to improve chunking: https://rollupjs.org/configuration-options/#output-manualchunks
+- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
+✓ built in 7.83s
+
+  dist/index.js  201.9kb
+
+⚡ Done in 17ms

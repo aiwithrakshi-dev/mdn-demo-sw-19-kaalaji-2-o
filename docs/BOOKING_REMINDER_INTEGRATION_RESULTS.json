@@ -1,0 +1,27 @@
+{
+  "ok": true,
+  "fixture": "booking.demo",
+  "prefix": "booking-itest-1796383515724-af93b2",
+  "checks": [
+    "day-before and morning rows pending after exact enqueue",
+    "same appointment-version enqueue deduplicates by stable ids",
+    "reschedule gets distinct ids and stale jobs are no-ops",
+    "valid processing creates two simulator-pending call rows",
+    "pause after enqueue suppresses processing",
+    "withdrawn call consent after enqueue suppresses processing",
+    "cancelled booking after enqueue suppresses processing",
+    "no actual calls or device sends"
+  ],
+  "ownedCallRows": [
+    {
+      "id": "booking-reminder-50a28f06226283d6de242ae52aae208d4373354eb1482db",
+      "status": "simulator_pending"
+    },
+    {
+      "id": "booking-reminder-785ed5a600e2545f2f5095394910b4f6440c46af8509250",
+      "status": "simulator_pending"
+    }
+  ],
+  "push": "testskip",
+  "cleanup": "owned fixture rows deleted in finally"
+}

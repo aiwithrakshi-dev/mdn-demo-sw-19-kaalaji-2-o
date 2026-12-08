@@ -1,0 +1,34 @@
+{
+  "generatedAt": "2026-12-07T15:00:20Z",
+  "scope": "Recipient-specific weekly report implementation continuation; not a full acceptance receipt",
+  "checks": {
+    "migration0010Applied": true,
+    "managedTables": ["report_recipients", "report_email_outbox", "reports"],
+    "latestManagedMigrationCreatedAt": 1796384500000,
+    "migrationIsAdditive": true,
+    "recipientIdsAreUserAndWeekBound": true,
+    "localSundaySevenPmAndDstUnitTests": true,
+    "structuredMoodDoseAlertBookingMessageContract": true,
+    "currentPrivacyReprojectsHistoricalContent": true,
+    "unknownRecipientFailsClosed": true,
+    "newQueueKindWeeklyReportMember": true,
+    "legacyWeeklyHandlerPreservedForAlreadyQueuedRows": true,
+    "familyStateUsesRecipientProjection": true,
+    "familyPdfRejectsMissingRecipientProjection": true,
+    "typescript": true,
+    "designLintFindings": 0,
+    "sourceCreditFindings": 0,
+    "buildApp": true,
+    "focusedMemberReportTests": {"passed": 11, "failed": 0},
+    "fullUnitTests": {"passed": 117, "failed": 0, "skipped": 1}
+  },
+  "notProven": [
+    "finite seeded HTTP generation of two member recipients with actual child rows",
+    "actual page/PDF extraction with Kannada and Hindi embedded fonts",
+    "recipient outbox deduplication and generic simulated-email receipt through the live API",
+    "restart and wall-clock worker proof for member report jobs",
+    "full Section 15 UI audit and Section 16 feature execution audit",
+    "final credited film, badge/OCR evidence, and release acceptance"
+  ],
+  "honesty": "The old family-level report compatibility rows remain available to coordinator views. Family members receive only a current recipient projection; a missing child row is shown as unavailable and the family PDF route returns 404 rather than exposing the legacy family aggregate. No publication was attempted."
+}

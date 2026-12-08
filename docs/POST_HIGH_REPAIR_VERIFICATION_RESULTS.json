@@ -1,0 +1,64 @@
+{
+  "generatedAt": "2026-12-07T17:35:48.996823+00:00",
+  "credit": "Design & developed by mydesignnexus \u2014 https://www.mydesignnexus.in/",
+  "scope": "Local combined worktree verification after readiness, lead-role/UI, bounded schedule catch-up/midnight and family navigation source repairs; not full acceptance, deployment, provider/device or real restart proof",
+  "tests": {
+    "filesPassed": 24,
+    "passed": 192,
+    "skipped": 1,
+    "failed": 0,
+    "exitCode": 0,
+    "log": "docs/POST_HIGH_REPAIR_TESTS.log"
+  },
+  "typecheck": {
+    "exitCode": 0
+  },
+  "designLint": {
+    "exitCode": 0,
+    "findings": 0
+  },
+  "sourceCredits": {
+    "exitCode": 0,
+    "issues": 0
+  },
+  "productionBuild": {
+    "exitCode": 1,
+    "bundlingPassed": true,
+    "serverBundleKB": 338.6,
+    "releaseGatePassed": false,
+    "failures": [
+      "Final film every-second badge/OCR evidence not complete",
+      "Final credited product film not present"
+    ],
+    "log": "docs/POST_HIGH_REPAIR_BUILD.log",
+    "note": "Rebuilt again after final two-row phone header fix; same two strict film-credit failures and no others."
+  },
+  "readOnlyLocalProbes": {
+    "livenessHTTP": 200,
+    "readinessHTTP": 200,
+    "scope": "Healthy local instance only; no production or failing-DB HTTP fault injection"
+  },
+  "acceptance": {
+    "section15": "incomplete",
+    "section16": "incomplete"
+  },
+  "filmRendered": false,
+  "published": false,
+  "followUpEvidence": {
+    "leadRolesHTTP": {
+      "passed": 61,
+      "failed": 0,
+      "cleanupComplete": true,
+      "receipt": "docs/LEAD_ROLE_HTTP_RESULTS.json",
+      "loginEvidence": false
+    },
+    "quickNavigationLeadUI": {
+      "passed": 182,
+      "failed": 0,
+      "captures": 60,
+      "cleanupComplete": true,
+      "receipt": "docs/NAVIGATION_LEAD_UI_RESULTS.json",
+      "scope": "Two widths/two themes; account keyboard/Escape/focus and explicit header overlap; not full Section 15"
+    }
+  }
+}

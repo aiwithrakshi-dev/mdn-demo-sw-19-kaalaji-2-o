@@ -1,0 +1,135 @@
+{
+  "_credit": "Design & developed by mydesignnexus — https://www.mydesignnexus.in/",
+  "language": "en",
+  "seniorName": "Lakshmi",
+  "medicineNames": [
+    "Amlodipine 5 mg",
+    "Metformin 500 mg"
+  ],
+  "familyNames": [
+    "Priya",
+    "Arjun"
+  ],
+  "steps": [
+    {
+      "key": "greeting",
+      "prompt": "Hello Lakshmi. This is Kaalaji calling for your daily check-in.",
+      "choices": {}
+    },
+    {
+      "key": "mood",
+      "prompt": "How are you feeling today?",
+      "choices": {
+        "0": "I feel well",
+        "1": "I feel okay",
+        "2": "I feel low",
+        "3": "I need to talk"
+      }
+    },
+    {
+      "key": "sleep",
+      "prompt": "How did you sleep last night?",
+      "choices": {
+        "0": "Slept well",
+        "1": "Some trouble",
+        "2": "Slept poorly",
+        "3": "Not sure"
+      }
+    },
+    {
+      "key": "food",
+      "prompt": "Have you been able to eat today?",
+      "choices": {
+        "0": "Ate enough",
+        "1": "A little",
+        "2": "Could not eat",
+        "3": "Not sure"
+      }
+    },
+    {
+      "key": "medicine-0",
+      "prompt": "Did you take Amlodipine 5 mg as prescribed?",
+      "choices": {
+        "0": "Taken",
+        "1": "Not yet",
+        "2": "Not sure",
+        "3": "Please repeat"
+      }
+    },
+    {
+      "key": "medicine-1",
+      "prompt": "Did you take Metformin 500 mg as prescribed?",
+      "choices": {
+        "0": "Taken",
+        "1": "Not yet",
+        "2": "Not sure",
+        "3": "Please repeat"
+      }
+    },
+    {
+      "key": "problems",
+      "prompt": "Do you have any pain or problem you want us to hear about?",
+      "choices": {
+        "0": "No problem",
+        "1": "I have a problem",
+        "2": "I need urgent help",
+        "3": "Not sure"
+      }
+    },
+    {
+      "key": "needs",
+      "prompt": "Do you need groceries, a doctor or test, a driver, or other help? Priya and Arjun can be told.",
+      "choices": {
+        "0": "Nothing today",
+        "1": "Groceries",
+        "2": "A doctor or test",
+        "3": "A driver or other help"
+      }
+    },
+    {
+      "key": "familymessage",
+      "prompt": "Is there anything you would like me to tell Priya and Arjun?",
+      "choices": {
+        "0": "No message",
+        "1": "I have a message",
+        "2": "Please ask them to call",
+        "3": "I need help"
+      }
+    },
+    {
+      "key": "warmclose",
+      "prompt": "Thank you for speaking with me. We will pass on only what you have chosen to share.",
+      "choices": {}
+    }
+  ],
+  "replies": {
+    "mood": "I feel okay today; my knee is a little sore",
+    "sleep": "I slept well",
+    "food": "I ate enough",
+    "medicine-0": "Taken",
+    "medicine-1": "Not sure",
+    "problems": "My knee is a little sore",
+    "needs": "I need groceries",
+    "familymessage": "Please tell Priya I am thinking of her",
+    "warmclose": "Thank you"
+  },
+  "redFlags": {
+    "fall/cannotgetup": "I fell and cannot get up",
+    "chestpain": "I have chest pain",
+    "breathing": "I cannot breathe",
+    "severebleeding": "The bleeding will not stop",
+    "suddenconfusion/slurredspeech": "My speech is suddenly slurred",
+    "fainting": "I fainted",
+    "not eaten days": "I have not eaten for days",
+    "suicidal words": "I want to die"
+  },
+  "medicalQuestion": "What medicine should I take for this pain?",
+  "privacyCommands": [
+    "Don't call tomorrow, I am travelling",
+    "Don't share my health notes",
+    "Don't share my mood",
+    "Don't share my medicines",
+    "Don't share my messages",
+    "Don't share my recordings"
+  ]
+}

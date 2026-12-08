@@ -1,0 +1,47 @@
+{
+  "ok": true,
+  "fixture": "users.demo",
+  "prefix": "queue-itest-1796378924898-1ebf11",
+  "checks": [
+    "stable enqueue deduplication",
+    "concurrent locked claims",
+    "stale-lock recovery",
+    "three-attempt retry and terminal failure",
+    "five/ten-minute escalation rows cancelled after acknowledgement"
+  ],
+  "ownedRowsBeforeCleanup": [
+    {
+      "id": "escalation_initial:queue-itest-1796378924898-1ebf11-ack-alert",
+      "status": "queued"
+    },
+    {
+      "id": "escalation_stage2:queue-itest-1796378924898-1ebf11-ack-alert",
+      "status": "done"
+    },
+    {
+      "id": "escalation_stage3:queue-itest-1796378924898-1ebf11-ack-alert",
+      "status": "done"
+    },
+    {
+      "id": "queue-itest-1796378924898-1ebf11-dedupe",
+      "status": "queued"
+    },
+    {
+      "id": "queue-itest-1796378924898-1ebf11-lock-a",
+      "status": "running"
+    },
+    {
+      "id": "queue-itest-1796378924898-1ebf11-lock-b",
+      "status": "running"
+    },
+    {
+      "id": "queue-itest-1796378924898-1ebf11-retry",
+      "status": "failed"
+    },
+    {
+      "id": "queue-itest-1796378924898-1ebf11-stale",
+      "status": "running"
+    }
+  ],
+  "push": "testskip"
+}

@@ -1,0 +1,40 @@
+TAP version 13
+# Subtest: blocked manifest reports incomplete status and blockers
+ok 1 - blocked manifest reports incomplete status and blockers
+  ---
+  duration_ms: 1.784568
+  type: 'test'
+  ...
+# Subtest: missing manifest is rejected before any render work
+ok 2 - missing manifest is rejected before any render work
+  ---
+  duration_ms: 2.631442
+  type: 'test'
+  ...
+# Subtest: malformed JSON and missing sections are rejected
+ok 3 - malformed JSON and missing sections are rejected
+  ---
+  duration_ms: 1.420511
+  type: 'test'
+  ...
+# Subtest: unsafe evidence filename is rejected even when a synthetic file claims to pass
+ok 4 - unsafe evidence filename is rejected even when a synthetic file claims to pass
+  ---
+  duration_ms: 0.333034
+  type: 'test'
+  ...
+# Subtest: synthetic pass succeeds only with safe, existing, non-empty evidence
+ok 5 - synthetic pass succeeds only with safe, existing, non-empty evidence
+  ---
+  duration_ms: 3.654403
+  type: 'test'
+  ...
+1..5
+# tests 5
+# suites 0
+# pass 5
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 120.26379

@@ -1,0 +1,164 @@
+{
+  "generatedAt": "2026-12-07T16:34:09.725768+00:00",
+  "scope": "Finite populated fictional HTTP member privacy checks including mutation denial; not full acceptance, report PDF, notification dispatch, or restart proof",
+  "owned": {
+    "seniorId": "6e669c9a-0f78-45f4-82e0-c2e28a4e10d3",
+    "medicineId": "d0af79a1-70ec-4a7e-bede-4b111ca80f76",
+    "callId": "46b2288c-fd74-44df-8760-0ee289b29a59",
+    "checkinId": "33f10f410b8734664671a5b1633bfcecf5070596ad94091cddd05a0a2bcc39fe",
+    "needId": "0b0ff881-6e07-40d7-8877-5097d5a3482a",
+    "bookingId": "3d099634-745e-4710-af1e-d4344d5de8f1"
+  },
+  "passed": 37,
+  "failed": 0,
+  "checks": [
+    {
+      "name": "New parent starts without consent",
+      "passed": true
+    },
+    {
+      "name": "Coordinator records evidenced global consent",
+      "passed": true
+    },
+    {
+      "name": "Private new-parent simulator requires authentication",
+      "passed": true
+    },
+    {
+      "name": "Assigned coordinator can open private new-parent simulator",
+      "passed": true
+    },
+    {
+      "name": "Family member cannot use simulator to bypass sharing",
+      "passed": true
+    },
+    {
+      "name": "Runtime selects an approved script with version provenance",
+      "passed": true
+    },
+    {
+      "name": "Owned privacy fixture has real persisted transcript and extracted values",
+      "passed": true
+    },
+    {
+      "name": "Family admin cannot record parent member consent",
+      "passed": true
+    },
+    {
+      "name": "Coordinator persists member-specific restriction",
+      "passed": true
+    },
+    {
+      "name": "Restricted member gets own effective scope after fresh request",
+      "passed": true
+    },
+    {
+      "name": "Restricted member care profile follows current scope",
+      "passed": true
+    },
+    {
+      "name": "Restricted member populated transcript obeys sharing",
+      "passed": true
+    },
+    {
+      "name": "Restricted member populated mood and reason obey sharing",
+      "passed": true
+    },
+    {
+      "name": "Restricted member populated sleep food and message obey sharing",
+      "passed": true
+    },
+    {
+      "name": "Restricted member populated medicine and dose rows obey sharing",
+      "passed": true
+    },
+    {
+      "name": "Restricted member populated booking row obeys sharing",
+      "passed": true
+    },
+    {
+      "name": "Other member gets own effective scope after fresh request",
+      "passed": true
+    },
+    {
+      "name": "Other member care profile follows current scope",
+      "passed": true
+    },
+    {
+      "name": "Other member populated transcript obeys sharing",
+      "passed": true
+    },
+    {
+      "name": "Other member populated mood and reason obey sharing",
+      "passed": true
+    },
+    {
+      "name": "Other member populated sleep food and message obey sharing",
+      "passed": true
+    },
+    {
+      "name": "Other member populated medicine and dose rows obey sharing",
+      "passed": true
+    },
+    {
+      "name": "Other member populated booking row obeys sharing",
+      "passed": true
+    },
+    {
+      "name": "Family member sees only own policy",
+      "passed": true
+    },
+    {
+      "name": "Cross-family privacy GET returns 404",
+      "passed": true
+    },
+    {
+      "name": "Vendor privacy GET returns 404",
+      "passed": true
+    },
+    {
+      "name": "Member scope rejects call permission injection",
+      "passed": true
+    },
+    {
+      "name": "Missing evidence is rejected",
+      "passed": true
+    },
+    {
+      "name": "Cross-family member target rejected",
+      "passed": true
+    },
+    {
+      "name": "Restricted family admin known-ID medicine mutation denied",
+      "passed": true
+    },
+    {
+      "name": "Restricted family admin known-ID dose mutation denied",
+      "passed": true
+    },
+    {
+      "name": "Family admin senior mutation returns own restricted consent only",
+      "passed": true
+    },
+    {
+      "name": "Family booking status mutation is forbidden and returns no private details",
+      "passed": true
+    },
+    {
+      "name": "Global withdrawal wins over member grant",
+      "passed": true
+    },
+    {
+      "name": "Booking row disappears after global withdrawal",
+      "passed": true
+    },
+    {
+      "name": "Previously populated transcript is hidden after current withdrawal",
+      "passed": true
+    },
+    {
+      "name": "Retained fictional audit parent is consent-disabled",
+      "passed": true
+    }
+  ]
+}

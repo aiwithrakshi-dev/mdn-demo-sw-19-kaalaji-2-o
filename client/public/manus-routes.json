@@ -1,0 +1,144 @@
+{
+  "routes": [
+    {
+      "path": "/",
+      "title": "Kaalaji"
+    },
+    {
+      "path": "/login"
+    },
+    {
+      "path": "/signup"
+    },
+    {
+      "path": "/forgot-password"
+    },
+    {
+      "path": "/reset-password/:token"
+    },
+    {
+      "path": "/invite/:token"
+    },
+    {
+      "path": "/how-calls-work"
+    },
+    {
+      "path": "/safety"
+    },
+    {
+      "path": "/privacy"
+    },
+    {
+      "path": "/terms"
+    },
+    {
+      "path": "/guides"
+    },
+    {
+      "path": "/phone/:seniorSlug"
+    },
+    {
+      "path": "/app"
+    },
+    {
+      "path": "/app/alerts"
+    },
+    {
+      "path": "/app/checkins"
+    },
+    {
+      "path": "/app/checkins/:id"
+    },
+    {
+      "path": "/app/medicines"
+    },
+    {
+      "path": "/app/needs"
+    },
+    {
+      "path": "/app/reports"
+    },
+    {
+      "path": "/app/reports/:id"
+    },
+    {
+      "path": "/app/messages"
+    },
+    {
+      "path": "/app/family"
+    },
+    {
+      "path": "/app/settings"
+    },
+    {
+      "path": "/app/about"
+    },
+    {
+      "path": "/console"
+    },
+    {
+      "path": "/console/families"
+    },
+    {
+      "path": "/console/families/:id"
+    },
+    {
+      "path": "/console/seniors/:id"
+    },
+    {
+      "path": "/console/calls"
+    },
+    {
+      "path": "/console/vendors"
+    },
+    {
+      "path": "/console/bookings"
+    },
+    {
+      "path": "/console/reports"
+    },
+    {
+      "path": "/console/activity"
+    },
+    {
+      "path": "/console/design-system"
+    },
+    {
+      "path": "/console/about"
+    },
+    {
+      "path": "/console/settings"
+    },
+    {
+      "path": "/console/lead",
+      "title": "Lead management"
+    },
+    {
+      "path": "/vendor"
+    },
+    {
+      "path": "/admin"
+    },
+    {
+      "path": "/admin/plans"
+    },
+    {
+      "path": "/admin/scripts"
+    },
+    {
+      "path": "/admin/watermark"
+    },
+    {
+      "path": "/admin/system"
+    },
+    {
+      "path": "/app/setup"
+    },
+    {
+      "path": "/vendor/bookings"
+    },
+    {
+      "path": "/vendor/profile"
+    }
+  ]
+}

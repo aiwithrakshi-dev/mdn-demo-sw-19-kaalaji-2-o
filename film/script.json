@@ -1,0 +1,332 @@
+{
+  "version": 1,
+  "product": "Kaalaji",
+  "language": "en-IN",
+  "narrationSource": "client/src/lib/media.ts",
+  "voicePolicy": "Parent-generated Manus en-IN storyteller WAVs; do not retime or substitute without audit approval.",
+  "chapters": [
+    {
+      "id": "01-intro",
+      "number": "01 / 08",
+      "kind": "intro",
+      "audio": "audio/01.wav",
+      "plannedDuration": 12,
+      "eyebrow": "CARE FOR PARENTS WHO LIVE ALONE",
+      "headline": "Know they're okay, every day.",
+      "subline": "Care, across the distance. No app needed for parents.",
+      "chips": [
+        "A daily call in their language",
+        "Alerts that reach someone",
+        "Your parent decides what's shared"
+      ],
+      "route": "/app",
+      "narration": "Welcome to Kaalaji. A friendly call to your parents every day, so you know they\u2019re okay, wherever you are. Care, across the distance. No app needed for parents.",
+      "beats": [
+        {
+          "sentence": "Welcome to Kaalaji.",
+          "event": "logo and name hold"
+        },
+        {
+          "sentence": "A friendly call to your parents every day, so you know they\u2019re okay, wherever you are.",
+          "event": "headline and Today browser frame"
+        },
+        {
+          "sentence": "Care, across the distance. No app needed for parents.",
+          "event": "intro callout card"
+        }
+      ],
+      "clip": "clips/01-intro.recorded.mp4"
+    },
+    {
+      "id": "02-check-in",
+      "number": "02 / 08",
+      "kind": "chapter",
+      "audio": "audio/02.wav",
+      "plannedDuration": 13,
+      "eyebrow": "DAILY CHECK-IN",
+      "headline": "A friendly call every day",
+      "bullets": [
+        "Consent comes first",
+        "Kannada, Hindi or English",
+        "Voice, sample reply or keypad"
+      ],
+      "highlight": {
+        "title": "In Kannada, Hindi or English",
+        "subline": "The phone simulator makes no real call."
+      },
+      "route": "/phone/lakshmi",
+      "clip": "clips/02-check-in.mp4",
+      "narration": "A friendly call every day, in Kannada, Hindi or English. The phone simulator makes no real call. Answer by voice, a sample reply or keypad, with consent first.",
+      "beats": [
+        {
+          "sentence": "A friendly call every day, in Kannada, Hindi or English.",
+          "event": "first two bullets"
+        },
+        {
+          "sentence": "The phone simulator makes no real call.",
+          "event": "phone simulator clip rings"
+        },
+        {
+          "sentence": "Answer by voice, a sample reply or keypad, with consent first.",
+          "event": "highlight card"
+        }
+      ]
+    },
+    {
+      "id": "03-understood",
+      "number": "03 / 08",
+      "kind": "chapter",
+      "audio": "audio/03.wav",
+      "plannedDuration": 13,
+      "eyebrow": "UNDERSTOOD",
+      "headline": "Mood, medicines and needs, noted",
+      "bullets": [
+        "Read the conversation",
+        "Mood words stay visible",
+        "Nothing diagnosed"
+      ],
+      "highlight": {
+        "title": "Nothing diagnosed",
+        "subline": "Your doctor decides."
+      },
+      "route": "/app/checkins",
+      "clip": "clips/03-understood.mp4",
+      "narration": "Mood, medicines and needs, noted. Read the conversation and their own words. Meals, sleep and a message for family stay connected. Nothing diagnosed. Your doctor decides.",
+      "beats": [
+        {
+          "sentence": "Mood, medicines and needs, noted.",
+          "event": "headline"
+        },
+        {
+          "sentence": "Read the conversation and their own words.",
+          "event": "transcript and mood words"
+        },
+        {
+          "sentence": "Meals, sleep and a message for family stay connected.",
+          "event": "needs and family message"
+        },
+        {
+          "sentence": "Nothing diagnosed. Your doctor decides.",
+          "event": "highlight card"
+        }
+      ]
+    },
+    {
+      "id": "04-medicines",
+      "number": "04 / 08",
+      "kind": "chapter",
+      "audio": "audio/04.wav",
+      "plannedDuration": 13,
+      "eyebrow": "MEDICINES",
+      "headline": "Reminders at the right time",
+      "bullets": [
+        "Add the prescribed medicine",
+        "Taken, missed or unsure",
+        "Refill reminders arrive"
+      ],
+      "highlight": {
+        "title": "Taken, missed or unsure, logged",
+        "subline": "Kaalaji never changes the prescription."
+      },
+      "route": "/app/medicines",
+      "clip": "clips/04-medicines.mp4",
+      "narration": "Reminders at the right time. Taken, missed or unsure, logged. The family records the prescribed medicine; Kaalaji never changes it. See missed doses and a refill reminder.",
+      "beats": [
+        {
+          "sentence": "Reminders at the right time.",
+          "event": "DoseGrid entrance"
+        },
+        {
+          "sentence": "Taken, missed or unsure, logged.",
+          "event": "dose states"
+        },
+        {
+          "sentence": "The family records the prescribed medicine; Kaalaji never changes it.",
+          "event": "prescription guardrail"
+        },
+        {
+          "sentence": "See missed doses and a refill reminder.",
+          "event": "highlight card"
+        }
+      ]
+    },
+    {
+      "id": "05-alerts",
+      "number": "05 / 08",
+      "kind": "chapter",
+      "audio": "audio/05.wav",
+      "plannedDuration": 13,
+      "eyebrow": "ALERTS",
+      "headline": "When something's wrong, someone knows",
+      "bullets": [
+        "Family and coordinator notified",
+        "Escalates until acknowledged",
+        "Call 112 for emergencies"
+      ],
+      "highlight": {
+        "title": "Escalates until acknowledged",
+        "subline": "Not an emergency service: call 112."
+      },
+      "route": "/app/alerts",
+      "clip": "clips/05-alerts.mp4",
+      "narration": "When something\u2019s wrong, someone knows. A concern reaches family and coordinator. Urgent alerts escalate until acknowledged, with a person\u2019s resolution note. Not an emergency service: call one one two.",
+      "beats": [
+        {
+          "sentence": "When something\u2019s wrong, someone knows.",
+          "event": "alert card entrance"
+        },
+        {
+          "sentence": "A concern reaches family and coordinator.",
+          "event": "chain starts"
+        },
+        {
+          "sentence": "Urgent alerts escalate until acknowledged, with a person\u2019s resolution note.",
+          "event": "acknowledgement"
+        },
+        {
+          "sentence": "Not an emergency service: call one one two.",
+          "event": "safety line and highlight"
+        }
+      ]
+    },
+    {
+      "id": "06-help-at-home",
+      "number": "06 / 08",
+      "kind": "chapter",
+      "audio": "audio/06.wav",
+      "plannedDuration": 13,
+      "eyebrow": "HELP AT HOME",
+      "headline": "Nurses, labs and drivers, booked",
+      "bullets": [
+        "Request a nurse, lab or driver",
+        "Verified local providers",
+        "Pay the provider directly"
+      ],
+      "highlight": {
+        "title": "Verified local providers",
+        "subline": "A coordinator proposes; the vendor accepts."
+      },
+      "route": "/app/needs",
+      "clip": "clips/06-help-at-home.mp4",
+      "narration": "Nurses, labs and drivers, booked. Request help from verified local providers. A coordinator proposes a visit, the vendor accepts and records completion. Pay the provider directly. No online billing.",
+      "beats": [
+        {
+          "sentence": "Nurses, labs and drivers, booked.",
+          "event": "need card"
+        },
+        {
+          "sentence": "Request help from verified local providers.",
+          "event": "provider list"
+        },
+        {
+          "sentence": "A coordinator proposes a visit, the vendor accepts and records completion.",
+          "event": "booking flip and vendor state"
+        },
+        {
+          "sentence": "Pay the provider directly. No online billing.",
+          "event": "highlight card"
+        }
+      ]
+    },
+    {
+      "id": "07-family-app",
+      "number": "07 / 08",
+      "kind": "chapter",
+      "audio": "audio/07.wav",
+      "plannedDuration": 13,
+      "eyebrow": "FAMILY APP",
+      "headline": "Their day, in your time zone",
+      "bullets": [
+        "See today in your time zone",
+        "Your parent chooses what to share",
+        "Pause calls anytime"
+      ],
+      "highlight": {
+        "title": "Your parent decides what's shared",
+        "subline": "Family members only see what their parent allowed."
+      },
+      "route": "/app",
+      "clip": "clips/07-family-app.mp4",
+      "narration": "Their day, in your time zone. See today, past check-ins and messages. Your parent decides what\u2019s shared and can pause calls. Family members only see what their parent allowed.",
+      "beats": [
+        {
+          "sentence": "Their day, in your time zone.",
+          "event": "Today card and time-zone pair"
+        },
+        {
+          "sentence": "See today, past check-ins and messages.",
+          "event": "family app navigation"
+        },
+        {
+          "sentence": "Your parent decides what\u2019s shared and can pause calls.",
+          "event": "privacy choices"
+        },
+        {
+          "sentence": "Family members only see what their parent allowed.",
+          "event": "highlight card"
+        }
+      ]
+    },
+    {
+      "id": "08-weekly-report",
+      "number": "08 / 08",
+      "kind": "chapter",
+      "audio": "audio/08.wav",
+      "plannedDuration": 13,
+      "eyebrow": "WEEKLY REPORT",
+      "headline": "A calm summary every Sunday",
+      "bullets": [
+        "Calls and medicines together",
+        "Care visits and notes",
+        "A coordinator watches over"
+      ],
+      "highlight": {
+        "title": "A real coordinator watches over",
+        "subline": "Fictional families make the demo safe to explore."
+      },
+      "route": "/app/reports",
+      "clip": "clips/08-weekly-report.mp4",
+      "narration": "A calm summary every Sunday. Calls, medicines, care visits and coordinator notes together in a weekly report and PDF. A real coordinator watches over. Fictional families make the demo safe to explore.",
+      "beats": [
+        {
+          "sentence": "A calm summary every Sunday.",
+          "event": "report heading"
+        },
+        {
+          "sentence": "Calls, medicines, care visits and coordinator notes together in a weekly report and PDF.",
+          "event": "report sections"
+        },
+        {
+          "sentence": "A real coordinator watches over.",
+          "event": "coordinator queue"
+        },
+        {
+          "sentence": "Fictional families make the demo safe to explore.",
+          "event": "highlight card"
+        }
+      ]
+    },
+    {
+      "id": "09-outro",
+      "number": "",
+      "kind": "outro",
+      "audio": "audio/09.wav",
+      "plannedDuration": 10,
+      "narration": "Far away. Never out of touch. Designed and developed by MyDesignNexus. Contact us on WhatsApp at plus nine one, eight eight six one, two four one nine eight four, to get started free today.",
+      "beats": [
+        {
+          "sentence": "Far away. Never out of touch.",
+          "event": "outro tagline"
+        },
+        {
+          "sentence": "Designed and developed by MyDesignNexus.",
+          "event": "credit line"
+        },
+        {
+          "sentence": "Contact us on WhatsApp at plus nine one, eight eight six one, two four one nine eight four, to get started free today.",
+          "event": "contact pill"
+        }
+      ]
+    }
+  ]
+}

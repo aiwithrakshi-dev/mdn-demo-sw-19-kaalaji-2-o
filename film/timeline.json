@@ -1,0 +1,105 @@
+{
+  "status": "duration-out-of-range",
+  "fps": 30,
+  "duration": 131.704,
+  "gapSeconds": 0.5,
+  "audioSpeed": 1.08,
+  "audioMeasured": true,
+  "chapters": [
+    {
+      "id": "01-intro",
+      "audio": "audio/01.wav",
+      "start": 0,
+      "end": 12.148,
+      "duration": 12.148,
+      "rawDuration": 13.12,
+      "speed": 1.08,
+      "measured": true
+    },
+    {
+      "id": "02-check-in",
+      "audio": "audio/02.wav",
+      "start": 12.648,
+      "end": 25.389,
+      "duration": 12.741,
+      "rawDuration": 13.76,
+      "speed": 1.08,
+      "measured": true
+    },
+    {
+      "id": "03-understood",
+      "audio": "audio/03.wav",
+      "start": 25.889,
+      "end": 40.889,
+      "duration": 15,
+      "rawDuration": 16.2,
+      "speed": 1.08,
+      "measured": true
+    },
+    {
+      "id": "04-medicines",
+      "audio": "audio/04.wav",
+      "start": 41.389,
+      "end": 55.167,
+      "duration": 13.778,
+      "rawDuration": 14.88,
+      "speed": 1.08,
+      "measured": true
+    },
+    {
+      "id": "05-alerts",
+      "audio": "audio/05.wav",
+      "start": 55.667,
+      "end": 70.704,
+      "duration": 15.037,
+      "rawDuration": 16.24,
+      "speed": 1.08,
+      "measured": true
+    },
+    {
+      "id": "06-help-at-home",
+      "audio": "audio/06.wav",
+      "start": 71.204,
+      "end": 86.13,
+      "duration": 14.926,
+      "rawDuration": 16.12,
+      "speed": 1.08,
+      "measured": true
+    },
+    {
+      "id": "07-family-app",
+      "audio": "audio/07.wav",
+      "start": 86.63,
+      "end": 99.963,
+      "duration": 13.333,
+      "rawDuration": 14.4,
+      "speed": 1.08,
+      "measured": true
+    },
+    {
+      "id": "08-weekly-report",
+      "audio": "audio/08.wav",
+      "start": 100.463,
+      "end": 116.685,
+      "duration": 16.222,
+      "rawDuration": 17.52,
+      "speed": 1.08,
+      "measured": true
+    },
+    {
+      "id": "09-outro",
+      "audio": "audio/09.wav",
+      "start": 117.185,
+      "end": 131.704,
+      "duration": 14.519,
+      "rawDuration": 15.68,
+      "speed": 1.08,
+      "measured": true
+    }
+  ],
+  "warnings": [
+    "05-alerts is 15.037s after atempo=1.08; requested chapter range is 11–15s.",
+    "08-weekly-report is 16.222s after atempo=1.08; requested chapter range is 11–15s.",
+    "Total duration 131.704s is outside the requested 100–130s range."
+  ]
+}

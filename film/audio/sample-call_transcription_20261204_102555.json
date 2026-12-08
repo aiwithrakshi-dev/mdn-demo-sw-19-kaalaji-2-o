@@ -1,0 +1,47 @@
+{
+  "duration": 15.6,
+  "language": "eng",
+  "segments": [
+    {
+      "start": 0.32,
+      "end": 1.12,
+      "text": "Good morning, Amma."
+    },
+    {
+      "start": 1.12,
+      "end": 2.72,
+      "text": "How are you feeling today?"
+    },
+    {
+      "start": 2.72,
+      "end": 4.32,
+      "text": "I'm feeling good."
+    },
+    {
+      "start": 4.32,
+      "end": 7.06,
+      "text": "I've had breakfast and taken my morning tablet."
+    },
+    {
+      "start": 7.06,
+      "end": 8.7,
+      "text": "That's good to hear."
+    },
+    {
+      "start": 8.7,
+      "end": 10.9,
+      "text": "Anything you'd like me to tell Priya?"
+    },
+    {
+      "start": 10.9,
+      "end": 13.3,
+      "text": "Tell her the jasmine is blooming."
+    },
+    {
+      "start": 13.3,
+      "end": 15.34,
+      "text": "Ask her to come home this weekend."
+    }
+  ],
+  "full_text": "Good morning, Amma. How are you feeling today? I'm feeling good. I've had breakfast and taken my morning tablet. That's good to hear. Anything you'd like me to tell Priya? Tell her the jasmine is blooming. Ask her to come home this weekend."
+}

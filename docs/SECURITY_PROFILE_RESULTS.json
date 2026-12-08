@@ -1,0 +1,171 @@
+{
+  "generatedAt": "2026-12-04T10:14:39.091074Z",
+  "target": "http://localhost:3000",
+  "scope": "Finite fictional HTTP security audit: concurrent simulator finish, single-use reset/invite claims, encrypted care-profile role/step-up contract, and admin-state clinical redaction.",
+  "passed": 32,
+  "failed": 0,
+  "checks": [
+    {
+      "name": "Local HTTP server is reachable",
+      "passed": true
+    },
+    {
+      "name": "Login seeded family_admin account",
+      "passed": true
+    },
+    {
+      "name": "Login seeded family_member account",
+      "passed": true
+    },
+    {
+      "name": "Login seeded other_family account",
+      "passed": true
+    },
+    {
+      "name": "Login seeded coordinator account",
+      "passed": true
+    },
+    {
+      "name": "Login seeded vendor account",
+      "passed": true
+    },
+    {
+      "name": "Login seeded platform_admin account",
+      "passed": true
+    },
+    {
+      "name": "Platform admin state has no clinical collections",
+      "passed": true
+    },
+    {
+      "name": "Pre-race family state is available for API-derived counts",
+      "passed": true
+    },
+    {
+      "name": "Read the source-defined simulator medicine catalog",
+      "passed": true
+    },
+    {
+      "name": "Start a new fictional simulator call",
+      "passed": true
+    },
+    {
+      "name": "Complete the new simulator call without privacy mutations",
+      "passed": true
+    },
+    {
+      "name": "Concurrent finishers return one checkin id",
+      "passed": true,
+      "detail": "finish statuses=200,200; returned ids=2; unique ids=1"
+    },
+    {
+      "name": "API-derived checkin and dose counts contain no duplicates",
+      "passed": true,
+      "detail": "HTTP 200; checkins_for_call=1; doses_for_call=4; expected_doses=4; unique_doses=4"
+    },
+    {
+      "name": "Create a uniquely named fictional reset audit user",
+      "passed": true
+    },
+    {
+      "name": "Request a fictional audit user's demo reset link",
+      "passed": true
+    },
+    {
+      "name": "Concurrent password reset claim is single-use",
+      "passed": true,
+      "detail": "reset statuses=200,400; expected exactly one HTTP 200 and one HTTP 400"
+    },
+    {
+      "name": "Create a fictional family invite for the concurrency audit",
+      "passed": true
+    },
+    {
+      "name": "Concurrent invite acceptance is single-use",
+      "passed": true,
+      "detail": "invite statuses=201,400; expected exactly one HTTP 201 and one HTTP 400"
+    },
+    {
+      "name": "Assigned coordinator can read the encrypted care profile contract",
+      "passed": true
+    },
+    {
+      "name": "Family member profile GET is consent-gated without changing privacy globals",
+      "passed": true,
+      "detail": "HTTP 403 expected=HTTP 403; This care profile is not shared with this account"
+    },
+    {
+      "name": "Family member profile PATCH is read-only",
+      "passed": true,
+      "detail": "HTTP 403 expected=HTTP 403; Care profile is read-only for this account"
+    },
+    {
+      "name": "Family admin GET follows the current health-notes consent gate",
+      "passed": true,
+      "detail": "HTTP 403 expected=HTTP 403; This care profile is not shared with this account"
+    },
+    {
+      "name": "Family admin PATCH requires DB-backed step-up",
+      "passed": true,
+      "detail": "HTTP 428 expected=HTTP 428; response error redacted"
+    },
+    {
+      "name": "Family admin can complete the password step-up exchange",
+      "passed": true
+    },
+    {
+      "name": "Family admin can save existing encrypted profile values unchanged after step-up",
+      "passed": true
+    },
+    {
+      "name": "Coordinator read-back confirms doctor/contact/health values remain unchanged",
+      "passed": true
+    },
+    {
+      "name": "Cross-family care profile GET is denied",
+      "passed": true,
+      "detail": "HTTP 404 expected=HTTP 404; Care profile not found"
+    },
+    {
+      "name": "Platform admin care profile GET is denied",
+      "passed": true,
+      "detail": "HTTP 403 expected=HTTP 403; Care profile access denied"
+    },
+    {
+      "name": "Platform admin care profile PATCH is denied",
+      "passed": true,
+      "detail": "HTTP 403 expected=HTTP 403; Care profile access denied"
+    },
+    {
+      "name": "Vendor care profile GET is denied",
+      "passed": true,
+      "detail": "HTTP 403 expected=HTTP 403; Care profile access denied"
+    },
+    {
+      "name": "Vendor care profile PATCH is denied",
+      "passed": true,
+      "detail": "HTTP 403 expected=HTTP 403; Care profile access denied"
+    }
+  ],
+  "created": {
+    "finishCheckinId": "fc1cc505b67b6d39a54dda4c5df7fd6c5456f38fce210517c8d532b53641b3f1",
+    "simulatorCallId": "ea258fd1-0bad-4a9b-b325-ac63dcc3831b",
+    "apiCheckinsForCall": 1,
+    "apiDosesForCall": 4,
+    "resetConcurrentStatuses": [
+      200,
+      400
+    ],
+    "inviteConcurrentStatuses": [
+      201,
+      400
+    ]
+  },
+  "limitations": [
+    "HTTP evidence does not prove database at-rest encryption; no SQL ciphertext check is claimed here.",
+    "Checkin and dose duplicate assertions are derived from the authenticated state API, not direct SQL counts.",
+    "The script does not alter privacy/consent globals. With the seeded healthNotes=false fixture, family-member and family-admin GETs are expected to be denied while the assigned coordinator read-back verifies unchanged values.",
+    "The run creates uniquely named fictional signup/reset and invite records, one simulator call/checkin/dose set, and profile activity audit rows; it performs no reset, delete, or fixture restoration.",
+    "The script is intended to run after the parent applies and restarts the security/profile integration. Running before that may produce clear route or race failures."
+  ]
+}

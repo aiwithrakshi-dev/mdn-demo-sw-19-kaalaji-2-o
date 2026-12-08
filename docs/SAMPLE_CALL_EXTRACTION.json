@@ -1,0 +1,29 @@
+{
+  "_credit": "Design & developed by mydesignnexus — https://www.mydesignnexus.in/",
+  "generatedAt": "2026-12-04T10:27:02.023Z",
+  "source": "film/audio/sample-call.wav; real recording transcribed 2026-12-04T10:25:55Z and compared with the four speaker turns on the sample player.",
+  "scope": "Short fictional illustrative conversation, not a full daily check-in and not a database mutation. Missing questions remain unknown. No named prescription was spoken, so no medicine-specific dose is inferred or saved.",
+  "durationSeconds": 15.6,
+  "indexedParentReplies": {
+    "mood": "I'm feeling good.",
+    "food": "I've had breakfast and taken my morning tablet.",
+    "familymessage": "Tell her the jasmine is blooming. Ask her to come home this weekend."
+  },
+  "extraction": {
+    "mood": "good",
+    "reason": [
+      "good"
+    ],
+    "sleep": "unknown",
+    "food": "unknown",
+    "problems": [],
+    "probs": [],
+    "needs": [],
+    "message": "Tell her the jasmine is blooming. Ask her to come home this weekend.",
+    "doses": {},
+    "problemStatus": "unknown",
+    "needsStatus": "unknown",
+    "messageStatus": "present"
+  },
+  "unscopedMedicineObservation": "Parent said they had taken a morning tablet; no medicine ID/name was established in this short sample."
+}

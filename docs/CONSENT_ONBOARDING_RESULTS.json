@@ -1,0 +1,216 @@
+{
+  "generatedAt": "2026-12-04T11:35:10.335134+00:00",
+  "scope": "Finite local in-person coordinator consent flow with initial explicit keypad permission followed by real Manus STT for voice sharing choice; not a live first call, browser microphone/device test, restart proof, or full acceptance",
+  "fictionalSeniorIds": [
+    "287655d0-16d9-41f0-8e28-fe9ca1501dc0",
+    "19c77648-1f31-46f0-880c-fd677fac00b6",
+    "1b2bbdd2-7ecd-42ce-9fc2-2b247ad4a3d2"
+  ],
+  "sessionIds": [
+    "5d971ce2-10ef-49e7-b9c4-445f17f17eb1",
+    "df908e7b-1617-4de9-9120-2eca206698d5",
+    "24010ca1-ee39-45a6-8e7f-90e165ca7c38"
+  ],
+  "passed": 48,
+  "failed": 0,
+  "checks": [
+    {
+      "name": "Coordinator reason is mandatory",
+      "passed": true
+    },
+    {
+      "name": "Family cannot record consent on parent behalf",
+      "passed": true
+    },
+    {
+      "name": "Unassigned family cannot start consent",
+      "passed": true
+    },
+    {
+      "name": "en: starts locally with six prompts and no service call",
+      "passed": true
+    },
+    {
+      "name": "en: ambiguous answer repeats without granting",
+      "passed": true
+    },
+    {
+      "name": "en: server denies capture before recording permission",
+      "passed": true
+    },
+    {
+      "name": "en: separate call and recording choices persisted",
+      "passed": true
+    },
+    {
+      "name": "en: browser-forged voice provenance rejected",
+      "passed": true
+    },
+    {
+      "name": "en: real transcription returns signed evidence",
+      "passed": true
+    },
+    {
+      "name": "en: measured real voice service latency",
+      "passed": true,
+      "seconds": 2.306,
+      "requirement": "under 4s; actual measured, not a unit-test assertion"
+    },
+    {
+      "name": "en: signed transcript cannot be changed to another choice",
+      "passed": true
+    },
+    {
+      "name": "en: actual voice choice is durably accepted",
+      "passed": true
+    },
+    {
+      "name": "en: signed reply cannot replay for another question",
+      "passed": true
+    },
+    {
+      "name": "Different coordinator cannot reply to owned session",
+      "passed": true
+    },
+    {
+      "name": "en: completed choices remain independent",
+      "passed": true
+    },
+    {
+      "name": "en: completed session cannot append another decision",
+      "passed": true
+    },
+    {
+      "name": "en: fresh family API sees only current permission projection",
+      "passed": true
+    },
+    {
+      "name": "Pause prevents further onboarding changes",
+      "passed": true
+    },
+    {
+      "name": "Paused parent cannot start a new consent session",
+      "passed": true
+    },
+    {
+      "name": "hi: starts locally with six prompts and no service call",
+      "passed": true
+    },
+    {
+      "name": "hi: ambiguous answer repeats without granting",
+      "passed": true
+    },
+    {
+      "name": "hi: server denies capture before recording permission",
+      "passed": true
+    },
+    {
+      "name": "hi: separate call and recording choices persisted",
+      "passed": true
+    },
+    {
+      "name": "hi: browser-forged voice provenance rejected",
+      "passed": true
+    },
+    {
+      "name": "hi: real transcription returns signed evidence",
+      "passed": true
+    },
+    {
+      "name": "hi: measured real voice service latency",
+      "passed": true,
+      "seconds": 2.605,
+      "requirement": "under 4s; actual measured, not a unit-test assertion"
+    },
+    {
+      "name": "hi: signed transcript cannot be changed to another choice",
+      "passed": true
+    },
+    {
+      "name": "hi: actual voice choice is durably accepted",
+      "passed": true
+    },
+    {
+      "name": "hi: signed reply cannot replay for another question",
+      "passed": true
+    },
+    {
+      "name": "hi: completed choices remain independent",
+      "passed": true
+    },
+    {
+      "name": "hi: completed session cannot append another decision",
+      "passed": true
+    },
+    {
+      "name": "hi: fresh family API sees only current permission projection",
+      "passed": true
+    },
+    {
+      "name": "kn: starts locally with six prompts and no service call",
+      "passed": true
+    },
+    {
+      "name": "kn: ambiguous answer repeats without granting",
+      "passed": true
+    },
+    {
+      "name": "kn: server denies capture before recording permission",
+      "passed": true
+    },
+    {
+      "name": "kn: separate call and recording choices persisted",
+      "passed": true
+    },
+    {
+      "name": "kn: browser-forged voice provenance rejected",
+      "passed": true
+    },
+    {
+      "name": "kn: real transcription returns signed evidence",
+      "passed": true
+    },
+    {
+      "name": "kn: measured real voice service latency",
+      "passed": true,
+      "seconds": 2.61,
+      "requirement": "under 4s; actual measured, not a unit-test assertion"
+    },
+    {
+      "name": "kn: signed transcript cannot be changed to another choice",
+      "passed": true
+    },
+    {
+      "name": "kn: actual voice choice is durably accepted",
+      "passed": true
+    },
+    {
+      "name": "kn: signed reply cannot replay for another question",
+      "passed": true
+    },
+    {
+      "name": "kn: completed choices remain independent",
+      "passed": true
+    },
+    {
+      "name": "kn: completed session cannot append another decision",
+      "passed": true
+    },
+    {
+      "name": "kn: fresh family API sees only current permission projection",
+      "passed": true
+    },
+    {
+      "name": "Owned fixture returned to no-call state 287655d0-16d9-41f0-8e28-fe9ca1501dc0",
+      "passed": true
+    },
+    {
+      "name": "Owned fixture returned to no-call state 19c77648-1f31-46f0-880c-fd677fac00b6",
+      "passed": true
+    },
+    {
+      "name": "Owned fixture returned to no-call state 1b2bbdd2-7ecd-42ce-9fc2-2b247ad4a3d2",
+      "passed": true
+    }
+  ]
+}

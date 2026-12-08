@@ -1,0 +1,46 @@
+{
+  "credit": "Design & developed by mydesignnexus \u2014 https://www.mydesignnexus.in/",
+  "manifestVersion": 1,
+  "status": "incomplete",
+  "sections": {
+    "15": {
+      "status": "incomplete",
+      "evidenceRefs": [
+        "docs/UI_AUDIT_REPORT.md",
+        "docs/UI_AUDIT_RESULTS.json",
+        "docs/DESIGN_CONFORMANCE.md",
+        "docs/PUBLIC_CONTACT_RESULTS.json",
+        "docs/NAVIGATION_LEAD_UI_RESULTS.json"
+      ],
+      "openBlockers": [
+        "The required complete state/language, expert-score, keyboard, screen-reader, older-adult, 200% reflow/text-spacing, reduced-motion, and low-end Android review is not complete. UI-M01's specific hero overlap is fixed and passed 84 bounded public-contact rechecks; this is not global Section 15 acceptance."
+      ]
+    },
+    "16": {
+      "status": "incomplete",
+      "evidenceRefs": [
+        "docs/FEATURE_AUDIT_REPORT.md",
+        "docs/TEST_REPORT.md",
+        "docs/ACCEPTANCE.md",
+        "docs/RESTART_PERSISTENCE_RESULTS.json",
+        "docs/AUTH_DEMO_HTTP_RESULTS.json",
+        "docs/MEMBER_PRIVACY_RESULTS.json",
+        "docs/CALL_LIFECYCLE_HTTP_RESULTS.json",
+        "docs/SAFETY_REPAIR_HTTP_RESULTS.json",
+        "docs/PUSH_DELIVERY_MYSQL_RESULTS.json",
+        "docs/POST_AER04_VERIFICATION_RESULTS.json",
+        "docs/POST_HIGH_REPAIR_VERIFICATION_RESULTS.json",
+        "docs/LEAD_ROLE_HTTP_RESULTS.json"
+      ],
+      "openBlockers": [
+        "The exhaustive every-control crawler, all endpoint/role states and actual scheduled-parent-call restart flow are not proven by the bounded HTTP, browser, SQL and harmless worker-fixture evidence.",
+        "Per-member privacy, voice consent onboarding, cached Manus call TTS, managed recording retention, runtime approved scripts, booking reminder calls, per-member Sunday report delivery and physical-device PWA/push acceptance remain incomplete."
+      ]
+    }
+  },
+  "openBlockers": [
+    "Section 15 pre-film application acceptance is incomplete.",
+    "Section 16 pre-film care-feature execution acceptance is incomplete."
+  ],
+  "note": "Fail-closed pre-film guard. Final film outputs are deliberately not a prerequisite for their own rendering: timing/clip readiness and Section 13 final sync/coverage/loudness/badge/credit acceptance are separate render/post-render gates. Change pre-film sections to passed only after recording their complete evidence; an ending approval does not waive these gates."
+}

@@ -1,0 +1,53 @@
+/*!
+ * Kaalaji · Design & developed by mydesignnexus — https://www.mydesignnexus.in/
+ * mydesignnexus
+ */
+@font-face { font-family:'Film Sans'; src:url('./assets/fonts/FilmSans-Regular.ttf') format('truetype'); font-style:normal; font-weight:400 500 600; font-display:swap; }
+@font-face { font-family:'Film Sans'; src:url('./assets/fonts/FilmSans-Bold.ttf') format('truetype'); font-style:normal; font-weight:700; font-display:swap; }
+:root { --bg:#FAF7F1; --surface:#FFFFFF; --surface-2:#F0ECE3; --line:#DED8CC; --ink:#171A18; --ink-2:#5C625E; --primary:#3E6B57; --on-primary:#FFFFFF; --dark-bg:#111412; --dark-surface:#191D1B; --dark-primary:#8CC7AE; }
+* { box-sizing:border-box; }
+html, body, #film-root { width:1920px; height:1080px; margin:0; overflow:hidden; background:var(--bg); }
+body { font-family:'Film Sans', 'DejaVu Sans', Arial, sans-serif; color:var(--ink); }
+.film-stage { position:relative; width:1920px; height:1080px; background:var(--bg); overflow:hidden; }
+.film-scene { position:absolute; inset:0; width:1920px; height:1080px; overflow:hidden; opacity:0; visibility:hidden; }
+.film-scene--intro, .film-scene--chapter { background:var(--bg); }
+.film-scene--intro { background:var(--bg); }
+.soft-circle { position:absolute; border-radius:999px; pointer-events:none; }
+.soft-circle--sage { width:760px; height:760px; right:-220px; top:-430px; background:#E1ECE4; }
+.soft-circle--sand { width:630px; height:630px; left:-290px; bottom:-430px; background:#F0E5D2; }
+.film-logo { position:absolute; left:80px; top:40px; display:flex; align-items:center; gap:14px; z-index:5; }
+.film-scene--intro .film-logo { left:110px; top:62px; gap:16px; }
+.film-logo__name { font-size:44px; font-weight:700; letter-spacing:-1.8px; }
+.house-mark { position:relative; display:inline-block; width:60px; height:60px; border-radius:14px; background:var(--primary); box-shadow:0 8px 24px rgba(62,107,87,.18); }
+.house-mark:before { content:''; position:absolute; left:13px; top:13px; width:34px; height:28px; background:var(--on-primary); clip-path:polygon(50% 0, 100% 34%, 92% 34%, 92% 100%, 8% 100%, 8% 34%, 0 34%); }
+.house-mark:after { content:''; position:absolute; left:27px; top:32px; width:10px; height:9px; background:var(--primary); border-radius:2px 2px 1px 1px; }
+.house-window { position:absolute; left:28px; top:30px; width:8px; height:8px; background:#F3C86E; border-radius:2px; z-index:2; }
+.film-logo--large { position:relative; left:auto; top:auto; gap:18px; }
+.film-logo--large .house-mark { width:76px; height:76px; border-radius:18px; background:var(--dark-primary); }
+.film-logo--large .house-mark:after { background:var(--dark-bg); }
+.film-logo--large .house-window { background:#F6D37D; }
+.film-logo--large .film-logo__name { color:var(--on-primary); font-size:60px; letter-spacing:-2px; }
+.film-logo--dark .house-mark:before { background:var(--dark-bg); }
+.eyebrow { display:inline-flex; align-items:center; min-height:30px; padding:5px 12px; border:1px solid var(--primary); border-radius:999px; color:var(--primary); font-size:14px; line-height:18px; font-weight:700; letter-spacing:1.2px; }
+.intro-copy { position:absolute; left:110px; top:210px; width:590px; z-index:3; }
+.intro-headline { margin:26px 0 20px; font-size:68px; line-height:1.03; letter-spacing:-2.7px; font-weight:700; max-width:590px; }
+.intro-subline { margin:0; color:var(--ink-2); font-size:30px; line-height:1.25; max-width:520px; }
+.intro-chips { display:flex; flex-direction:column; gap:10px; margin-top:32px; align-items:flex-start; }
+.intro-chips span { display:block; padding:10px 15px; border:1px solid var(--line); border-radius:999px; background:rgba(255,255,255,.52); color:var(--ink-2); font-size:19px; line-height:24px; }
+.chapter-counter { position:absolute; top:50px; right:80px; z-index:5; border:1px solid var(--line); border-radius:999px; padding:8px 17px; color:var(--ink-2); font-size:18px; line-height:24px; font-weight:700; letter-spacing:.8px; background:rgba(255,255,255,.4); }
+.browser-frame { position:absolute; right:80px; top:132px; width:1180px; height:808px; border:1px solid var(--line); border-radius:16px; background:var(--surface); overflow:hidden; box-shadow:0 20px 60px rgba(30,44,37,.16); z-index:2; }
+.film-scene--intro .browser-frame { right:110px; top:230px; width:860px; height:620px; }
+.browser-toolbar { display:flex; align-items:center; gap:9px; height:54px; padding:0 20px; background:var(--surface-2); border-bottom:1px solid var(--line); }
+.window-dot { width:12px; height:12px; border-radius:50%; }
+.window-dot--red { background:#D9897D; }.window-dot--yellow { background:#E2B45E; }.window-dot--green { background:#82AE91; }
+.browser-url { margin-left:12px; height:30px; display:flex; align-items:center; padding:0 14px; border-radius:999px; background:var(--surface); color:var(--ink-2); font-family:monospace; font-size:14px; }
+.browser-content { position:absolute; inset:54px 0 0; background:#FAF7F1; overflow:hidden; }
+.clip-missing { display:grid; place-items:center; width:100%; height:100%; padding:40px; color:#8A3E32; background:#FFF3EF; font-size:24px; font-weight:700; text-align:center; }
+.app-clip { display:block; width:100%; height:100%; object-fit:cover; background:#FAF7F1; }
+.intro-callout { position:absolute; left:720px; top:778px; width:430px; padding:20px 24px; border:2px solid var(--primary); border-radius:14px; background:var(--surface); box-shadow:0 14px 30px rgba(38,73,55,.14); z-index:4; }.intro-callout strong { display:block; color:var(--primary); font-size:25px; line-height:1.15; }.intro-callout span { display:block; margin-top:7px; color:var(--ink-2); font-size:17px; }
+.chapter-copy { position:absolute; left:80px; top:155px; width:525px; z-index:3; }.chapter-headline { margin:24px 0 26px; font-size:50px; line-height:1.06; letter-spacing:-1.7px; font-weight:700; }.chapter-bullets { display:flex; flex-direction:column; gap:22px; }.chapter-bullet { display:flex; align-items:flex-start; gap:13px; }.chapter-bullet > span { flex:none; display:grid; place-items:center; width:28px; height:28px; border-radius:50%; background:var(--primary); color:var(--on-primary); font-size:17px; font-weight:700; margin-top:2px; }.chapter-bullet p { margin:0; font-size:26px; line-height:1.13; letter-spacing:-.4px; }.highlight-card { position:absolute; left:0; top:685px; width:525px; height:110px; display:flex; align-items:center; border:2px solid var(--primary); border-radius:8px; background:var(--surface); overflow:hidden; }.highlight-bar { width:8px; align-self:stretch; background:var(--primary); }.highlight-card div { padding:0 22px; }.highlight-card strong { display:block; color:var(--primary); font-size:26px; line-height:1.1; }.highlight-card span:not(.highlight-bar) { display:block; margin-top:7px; color:var(--ink-2); font-size:20px; line-height:1.2; }
+.film-badge { position:absolute; right:24px; bottom:24px; width:192px; height:52px; border-radius:8px; padding:8px 14px; background:#1C3328; color:#fff; z-index:10; }.film-badge strong { display:block; font-size:20px; line-height:20px; font-weight:700; }.film-badge span { display:block; margin-top:2px; font-size:14px; line-height:16px; opacity:.92; }.film-badge--dark { border:1px solid rgba(255,255,255,.55); }
+.film-scene--outro { background:var(--dark-bg); color:#fff; }.outro-circle { position:absolute; border-radius:999px; background:#1A211D; }.outro-circle--top { width:720px; height:720px; top:-490px; right:-160px; }.outro-circle--bottom { width:800px; height:800px; bottom:-570px; left:-240px; }.outro-content { position:absolute; inset:190px 0 auto; display:flex; flex-direction:column; align-items:center; text-align:center; z-index:2; }.outro-content h2 { margin:36px 0 20px; color:#fff; font-size:52px; line-height:1.08; letter-spacing:-1.6px; }.outro-locations { margin:0; color:#D3E4D8; font-size:26px; line-height:1.4; }.contact-pill { margin-top:42px; display:grid; place-items:center; width:980px; height:78px; border-radius:999px; background:#fff; color:var(--primary); font-size:30px; font-weight:700; }.outro-credit { margin-top:28px; color:#B4D0BD; font-size:24px; line-height:1.3; font-weight:700; }
+@media (prefers-reduced-motion: reduce) { .film-scene * { transition:none !important; } }
+
+.house-mark::before,.house-mark::after,.house-window{display:none}.house-mark img{display:block;width:100%;height:100%}.film-scene--chapter .house-mark{width:40px;height:40px}.film-logo--large .house-mark{background:var(--surface)}

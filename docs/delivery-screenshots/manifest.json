@@ -1,0 +1,302 @@
+[
+  {
+    "route": "/",
+    "theme": "light",
+    "viewport": [
+      1440,
+      900
+    ],
+    "fullPageCaptureMethod": "stitchedViewportScreenshots",
+    "warmScroll": true,
+    "settleMs": 2000,
+    "file": "/home/ubuntu/kaalaji/docs/delivery-screenshots/landing-stitched-light-1440.png",
+    "height": 6337,
+    "slices": [
+      {
+        "scrollY": 0,
+        "trimTop": 0
+      },
+      {
+        "scrollY": 746,
+        "trimTop": 154
+      },
+      {
+        "scrollY": 1492,
+        "trimTop": 154
+      },
+      {
+        "scrollY": 2238,
+        "trimTop": 154
+      },
+      {
+        "scrollY": 2984,
+        "trimTop": 154
+      },
+      {
+        "scrollY": 3730,
+        "trimTop": 154
+      },
+      {
+        "scrollY": 4476,
+        "trimTop": 154
+      },
+      {
+        "scrollY": 5222,
+        "trimTop": 154
+      },
+      {
+        "scrollY": 5437,
+        "trimTop": 154
+      }
+    ],
+    "sections": {
+      "hero": {
+        "file": "/home/ubuntu/kaalaji/docs/delivery-screenshots/landing-hero-light-1440.png",
+        "top": 154,
+        "bottom": 864
+      },
+      "film": {
+        "file": "/home/ubuntu/kaalaji/docs/delivery-screenshots/landing-film-light-1440.png",
+        "top": 864,
+        "bottom": 1918
+      },
+      "contact": {
+        "file": "/home/ubuntu/kaalaji/docs/delivery-screenshots/landing-contact-light-1440.png",
+        "top": 5830,
+        "bottom": 6143
+      }
+    },
+    "note": "Repeated sticky header suppressed after first slice; this is capture evidence, not an all-state audit."
+  },
+  {
+    "route": "/",
+    "theme": "dark",
+    "viewport": [
+      1440,
+      900
+    ],
+    "fullPageCaptureMethod": "stitchedViewportScreenshots",
+    "warmScroll": true,
+    "settleMs": 2000,
+    "file": "/home/ubuntu/kaalaji/docs/delivery-screenshots/landing-stitched-dark-1440.png",
+    "height": 6337,
+    "slices": [
+      {
+        "scrollY": 0,
+        "trimTop": 0
+      },
+      {
+        "scrollY": 746,
+        "trimTop": 154
+      },
+      {
+        "scrollY": 1492,
+        "trimTop": 154
+      },
+      {
+        "scrollY": 2238,
+        "trimTop": 154
+      },
+      {
+        "scrollY": 2984,
+        "trimTop": 154
+      },
+      {
+        "scrollY": 3730,
+        "trimTop": 154
+      },
+      {
+        "scrollY": 4476,
+        "trimTop": 154
+      },
+      {
+        "scrollY": 5222,
+        "trimTop": 154
+      },
+      {
+        "scrollY": 5437,
+        "trimTop": 154
+      }
+    ],
+    "sections": {
+      "hero": {
+        "file": "/home/ubuntu/kaalaji/docs/delivery-screenshots/landing-hero-dark-1440.png",
+        "top": 154,
+        "bottom": 864
+      },
+      "film": {
+        "file": "/home/ubuntu/kaalaji/docs/delivery-screenshots/landing-film-dark-1440.png",
+        "top": 864,
+        "bottom": 1918
+      },
+      "contact": {
+        "file": "/home/ubuntu/kaalaji/docs/delivery-screenshots/landing-contact-dark-1440.png",
+        "top": 5830,
+        "bottom": 6143
+      }
+    },
+    "note": "Repeated sticky header suppressed after first slice; this is capture evidence, not an all-state audit."
+  },
+  {
+    "route": "/",
+    "theme": "light",
+    "viewport": [
+      390,
+      844
+    ],
+    "fullPageCaptureMethod": "stitchedViewportScreenshots",
+    "warmScroll": true,
+    "settleMs": 2000,
+    "file": "/home/ubuntu/kaalaji/docs/delivery-screenshots/landing-stitched-light-390.png",
+    "height": 8052,
+    "slices": [
+      {
+        "scrollY": 0,
+        "trimTop": 0
+      },
+      {
+        "scrollY": 690,
+        "trimTop": 154
+      },
+      {
+        "scrollY": 1380,
+        "trimTop": 154
+      },
+      {
+        "scrollY": 2070,
+        "trimTop": 154
+      },
+      {
+        "scrollY": 2760,
+        "trimTop": 154
+      },
+      {
+        "scrollY": 3450,
+        "trimTop": 154
+      },
+      {
+        "scrollY": 4140,
+        "trimTop": 154
+      },
+      {
+        "scrollY": 4830,
+        "trimTop": 154
+      },
+      {
+        "scrollY": 5520,
+        "trimTop": 154
+      },
+      {
+        "scrollY": 6210,
+        "trimTop": 154
+      },
+      {
+        "scrollY": 6900,
+        "trimTop": 154
+      },
+      {
+        "scrollY": 7208,
+        "trimTop": 154
+      }
+    ],
+    "sections": {
+      "hero": {
+        "file": "/home/ubuntu/kaalaji/docs/delivery-screenshots/landing-hero-light-390.png",
+        "top": 154,
+        "bottom": 1114
+      },
+      "film": {
+        "file": "/home/ubuntu/kaalaji/docs/delivery-screenshots/landing-film-light-390.png",
+        "top": 1113,
+        "bottom": 1867
+      },
+      "contact": {
+        "file": "/home/ubuntu/kaalaji/docs/delivery-screenshots/landing-contact-light-390.png",
+        "top": 7287,
+        "bottom": 7695
+      }
+    },
+    "note": "Repeated sticky header suppressed after first slice; this is capture evidence, not an all-state audit."
+  },
+  {
+    "route": "/",
+    "theme": "dark",
+    "viewport": [
+      390,
+      844
+    ],
+    "fullPageCaptureMethod": "stitchedViewportScreenshots",
+    "warmScroll": true,
+    "settleMs": 2000,
+    "file": "/home/ubuntu/kaalaji/docs/delivery-screenshots/landing-stitched-dark-390.png",
+    "height": 8052,
+    "slices": [
+      {
+        "scrollY": 0,
+        "trimTop": 0
+      },
+      {
+        "scrollY": 690,
+        "trimTop": 154
+      },
+      {
+        "scrollY": 1380,
+        "trimTop": 154
+      },
+      {
+        "scrollY": 2070,
+        "trimTop": 154
+      },
+      {
+        "scrollY": 2760,
+        "trimTop": 154
+      },
+      {
+        "scrollY": 3450,
+        "trimTop": 154
+      },
+      {
+        "scrollY": 4140,
+        "trimTop": 154
+      },
+      {
+        "scrollY": 4830,
+        "trimTop": 154
+      },
+      {
+        "scrollY": 5520,
+        "trimTop": 154
+      },
+      {
+        "scrollY": 6210,
+        "trimTop": 154
+      },
+      {
+        "scrollY": 6900,
+        "trimTop": 154
+      },
+      {
+        "scrollY": 7208,
+        "trimTop": 154
+      }
+    ],
+    "sections": {
+      "hero": {
+        "file": "/home/ubuntu/kaalaji/docs/delivery-screenshots/landing-hero-dark-390.png",
+        "top": 154,
+        "bottom": 1114
+      },
+      "film": {
+        "file": "/home/ubuntu/kaalaji/docs/delivery-screenshots/landing-film-dark-390.png",
+        "top": 1113,
+        "bottom": 1867
+      },
+      "contact": {
+        "file": "/home/ubuntu/kaalaji/docs/delivery-screenshots/landing-contact-dark-390.png",
+        "top": 7287,
+        "bottom": 7695
+      }
+    },
+    "note": "Repeated sticky header suppressed after first slice; this is capture evidence, not an all-state audit."
+  }
+]

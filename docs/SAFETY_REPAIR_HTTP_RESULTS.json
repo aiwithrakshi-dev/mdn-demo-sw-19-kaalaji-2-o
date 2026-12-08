@@ -1,0 +1,207 @@
+{
+  "generatedAt": "2026-12-07T16:45:56.940Z",
+  "scope": "Bounded real HTTP/managed-MySQL owned-fictional fixture proof; sessions test-provisioned; no login, physical-device, restart, injected-failure, PDF or full acceptance claim",
+  "credit": "Design & developed by mydesignnexus — https://www.mydesignnexus.in/",
+  "fixture": {
+    "prefix": "safety-47b9152b",
+    "familyId": "safety-47b9152b-family",
+    "seniorId": "safety-47b9152b-senior",
+    "ownedCallIds": [
+      "79570967-32a5-4d8f-a43b-97635a6c56a7",
+      "99e0999e-1020-4a03-bd5c-c6e51e6c20de",
+      "3ecbb964-0a9e-48fe-9d45-4453f7df345d",
+      "b84b72e7-0226-4a1b-b22c-89fbf6965171",
+      "58df2d47-1437-42b2-ab14-178bc847cd26"
+    ],
+    "ownedAlertIds": [
+      "call-red-flag:79570967-32a5-4d8f-a43b-97635a6c56a7",
+      "call-red-flag:99e0999e-1020-4a03-bd5c-c6e51e6c20de",
+      "safety-47b9152b-private-medicine-alert"
+    ],
+    "ownedJobIds": [
+      "escalation_initi-159e530d716632fef843f390631ad2326b10fe7854341ae",
+      "escalation_stage-ff40473b1fcd7f833e011eaf689bf535f0efc0d59e01445",
+      "escalation_stage-f0497816aca7495013c9f052dfb18480a9075f0be774fe1",
+      "escalation_initi-8c4291b7be5737081f88eb62530f3eed7348426a02ac2b7",
+      "escalation_stage-26a91e8b4a0b101bef78b66f9048a4ae770f91bb4ff5309",
+      "escalation_stage-7776161b39690dc4ca644878301d5112bdcf0f40f30dfe4"
+    ]
+  },
+  "passed": 37,
+  "failed": 0,
+  "errorType": null,
+  "cleanupErrors": [],
+  "observations": {
+    "concurrentRedFlagReplies": [
+      {
+        "status": 200,
+        "sameAlert": true
+      },
+      {
+        "status": 200,
+        "sameAlert": true
+      }
+    ],
+    "initialDelivery": {
+      "manualClaim": true,
+      "manualOutcome": "done",
+      "recipientRoles": [
+        "coordinator",
+        "admin"
+      ],
+      "notificationCount": 2
+    },
+    "cleanupErrors": [],
+    "cleanupComplete": true
+  },
+  "checks": [
+    {
+      "name": "Fixture recipients have no physical-device push subscriptions",
+      "passed": true
+    },
+    {
+      "name": "Unconsented owned senior cannot start a call",
+      "passed": true
+    },
+    {
+      "name": "Explicit fictional consent persists through API",
+      "passed": true
+    },
+    {
+      "name": "Consented owned senior can start a call",
+      "passed": true
+    },
+    {
+      "name": "Concurrent red flags return the same durable alert",
+      "passed": true
+    },
+    {
+      "name": "Urgent call cannot be finalized as a routine check-in",
+      "passed": true
+    },
+    {
+      "name": "Concurrent red flags persist exactly one alert",
+      "passed": true
+    },
+    {
+      "name": "Urgent commit contains all three stable escalation jobs",
+      "passed": true
+    },
+    {
+      "name": "Delayed stages remain five and ten minutes after the initial stage",
+      "passed": true
+    },
+    {
+      "name": "Initial in-app delivery reaches only assigned coordinator and family admin",
+      "passed": true
+    },
+    {
+      "name": "Later urgent replay remains idempotent",
+      "passed": true
+    },
+    {
+      "name": "Assigned coordinator can acknowledge the owned urgent alert",
+      "passed": true
+    },
+    {
+      "name": "Acknowledgement suppresses both delayed notification stages",
+      "passed": true
+    },
+    {
+      "name": "Incomplete active check-in cannot finalize before a pending reply",
+      "passed": true
+    },
+    {
+      "name": "Concurrent premature finish cannot discard a red flag",
+      "passed": true
+    },
+    {
+      "name": "Family alert uses an opaque presentation reference",
+      "passed": true
+    },
+    {
+      "name": "Family administrator can acknowledge through the scoped opaque reference",
+      "passed": true
+    },
+    {
+      "name": "Complete script can finalize and repeated finish creates one check-in",
+      "passed": true
+    },
+    {
+      "name": "Concurrent partial withdrawals both persist without lost updates",
+      "passed": true
+    },
+    {
+      "name": "Medicine-only withdrawal hides mixed alert summary and resolution",
+      "passed": true
+    },
+    {
+      "name": "Restricted alert and notification identifiers reveal no semantic medicine labels",
+      "passed": true
+    },
+    {
+      "name": "Unrelated health-note scope stays enabled during medicine-only withdrawal",
+      "passed": true
+    },
+    {
+      "name": "All-text-scope positive control exposes owned alert detail",
+      "passed": true
+    },
+    {
+      "name": "Concurrent start versus pause returns only eligible start or blocked start",
+      "passed": true
+    },
+    {
+      "name": "A call started before the concurrent pause cannot finalize afterward",
+      "passed": true
+    },
+    {
+      "name": "Exact no-reason spoken pause stops the call without next question",
+      "passed": true
+    },
+    {
+      "name": "Spoken pause leaves durable call-linked evidence",
+      "passed": true
+    },
+    {
+      "name": "Spoken pause blocks subsequent start",
+      "passed": true
+    },
+    {
+      "name": "Another vendor cannot mutate the owned booking",
+      "passed": true
+    },
+    {
+      "name": "Family roles cannot mutate provider booking status",
+      "passed": true
+    },
+    {
+      "name": "Vendor cannot complete an unaccepted request",
+      "passed": true
+    },
+    {
+      "name": "Owning vendor can accept a requested booking",
+      "passed": true
+    },
+    {
+      "name": "Vendor cannot cancel or regress an accepted booking",
+      "passed": true
+    },
+    {
+      "name": "Whitespace-only completion note is rejected",
+      "passed": true
+    },
+    {
+      "name": "Provider-entered completion note is trimmed and persisted",
+      "passed": true
+    },
+    {
+      "name": "Completed booking cannot be reopened",
+      "passed": true
+    },
+    {
+      "name": "Owned fixture retained consent-disabled, unpaused, with no active calls",
+      "passed": true
+    }
+  ]
+}

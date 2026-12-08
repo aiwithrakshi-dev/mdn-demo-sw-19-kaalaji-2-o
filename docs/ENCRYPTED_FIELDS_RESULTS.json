@@ -1,0 +1,39 @@
+{
+  "generatedAt": "2026-12-04T10:17:57.477Z",
+  "scope": "Created one clearly fictional audit parent via the authenticated onboarding API; read all five persisted fields through Drizzle and verified AES-GCM round-trip in memory. No clinical content or ciphertext printed. Fixture retained for audit evidence, all consent false; no call or external delivery.",
+  "fixtureId": "4fd03d0e-2f01-47ae-9c25-0deb00390b09",
+  "callsDisabled": true,
+  "passed": true,
+  "checks": [
+    {
+      "field": "phone",
+      "populated": true,
+      "ciphertextNotPlaintext": true,
+      "authenticatedRoundTrip": true
+    },
+    {
+      "field": "address",
+      "populated": true,
+      "ciphertextNotPlaintext": true,
+      "authenticatedRoundTrip": true
+    },
+    {
+      "field": "emergency",
+      "populated": true,
+      "ciphertextNotPlaintext": true,
+      "authenticatedRoundTrip": true
+    },
+    {
+      "field": "doctor",
+      "populated": true,
+      "ciphertextNotPlaintext": true,
+      "authenticatedRoundTrip": true
+    },
+    {
+      "field": "healthNotes",
+      "populated": true,
+      "ciphertextNotPlaintext": true,
+      "authenticatedRoundTrip": true
+    }
+  ]
+}

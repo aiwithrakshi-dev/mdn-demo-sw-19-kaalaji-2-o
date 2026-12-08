@@ -1,0 +1,129 @@
+{
+  "_credit": "Kaalaji · Design & developed by mydesignnexus — https://www.mydesignnexus.in/",
+  "schemaVersion": 1,
+  "mode": "capture",
+  "generatedAt": "2026-12-04T10:23:21.527Z",
+  "selection": {
+    "limitPerTable": 20,
+    "orderBy": "id ASC",
+    "schedulesSourceTable": "doses"
+  },
+  "tables": {
+    "seniors": [
+      "4fd03d0e-2f01-47ae-9c25-0deb00390b09",
+      "senior-kamala",
+      "senior-lakshmi",
+      "senior-ramesh",
+      "senior-shivanna"
+    ],
+    "medicines": [
+      "med-kamala-bp",
+      "med-kamala-joint",
+      "med-lakshmi-bp",
+      "med-lakshmi-gas",
+      "med-lakshmi-sugar",
+      "med-lakshmi-vit",
+      "med-ramesh-heart",
+      "med-ramesh-joint",
+      "med-shivanna-bp"
+    ],
+    "schedules": [
+      "0680f2a3-0e42-474a-b37c-96356a53bc97-med-lakshmi-bp",
+      "0680f2a3-0e42-474a-b37c-96356a53bc97-med-lakshmi-gas",
+      "0680f2a3-0e42-474a-b37c-96356a53bc97-med-lakshmi-sugar",
+      "0680f2a3-0e42-474a-b37c-96356a53bc97-med-lakshmi-vit",
+      "0b26e3e1-313e-4e8a-b89a-22dd21111744-med-lakshmi-bp",
+      "0b26e3e1-313e-4e8a-b89a-22dd21111744-med-lakshmi-gas",
+      "0b26e3e1-313e-4e8a-b89a-22dd21111744-med-lakshmi-sugar",
+      "0b26e3e1-313e-4e8a-b89a-22dd21111744-med-lakshmi-vit",
+      "27436728-f702-41a7-bae9-545bc497d57c-med-lakshmi-bp",
+      "27436728-f702-41a7-bae9-545bc497d57c-med-lakshmi-gas",
+      "27436728-f702-41a7-bae9-545bc497d57c-med-lakshmi-sugar",
+      "27436728-f702-41a7-bae9-545bc497d57c-med-lakshmi-vit",
+      "2755726e-7074-4338-b0e5-dda6d3c27572-med-lakshmi-bp",
+      "2755726e-7074-4338-b0e5-dda6d3c27572-med-lakshmi-gas",
+      "2755726e-7074-4338-b0e5-dda6d3c27572-med-lakshmi-sugar",
+      "2755726e-7074-4338-b0e5-dda6d3c27572-med-lakshmi-vit",
+      "438a87f2-4ce3-4bc6-aaa7-3f9a00fa7efa-med-lakshmi-bp",
+      "438a87f2-4ce3-4bc6-aaa7-3f9a00fa7efa-med-lakshmi-gas",
+      "438a87f2-4ce3-4bc6-aaa7-3f9a00fa7efa-med-lakshmi-sugar",
+      "438a87f2-4ce3-4bc6-aaa7-3f9a00fa7efa-med-lakshmi-vit"
+    ],
+    "checkins": [
+      "088e429546be08d73951a8a3b78bcd30ec45ee27598e32aac01fdfc89fb084b4",
+      "0f885af889af7dcdbbd14c7bbf793967fdfa8288da086cbcd16cc19142ec71e5",
+      "2f61c6cdf0c50f9de2d19ffb1d3541e9ac6e15ad8e25fe1a34c8f68ac3217f9e",
+      "5eeffc93-a823-453a-99af-e29e4365e157",
+      "6cf1127b-d74d-4882-9cd7-42b74a010dee",
+      "7639bfb7-1fe6-49ee-9a94-91426f3e9a82",
+      "768514540e851710d7baad5a8f5b11cf630f1c8a2f8d755160979b81f036cb7a",
+      "8b08b27a-f7b8-4bdc-a77b-a81cc0cb2ba8",
+      "9fa03d23a55075ac575bbd6bf92a27954fcb02630bec6edeafcab4940c39f35a",
+      "bc7644b40fd0772f4f466a7ce221dd2235a4b63fbb917cfdc14afe0b561dd94a",
+      "c87c9feb-86a8-424e-96da-46bb61b7d58b",
+      "ca959f92-0cd6-4b15-b21e-8823271abd6a",
+      "cbe1ac62-97ed-4d39-95c4-e5cf08d2f279",
+      "cc93c8f4-4a52-44b3-8c36-c5783f640898",
+      "checkin-senior-kamala-1",
+      "checkin-senior-kamala-10",
+      "checkin-senior-kamala-11",
+      "checkin-senior-kamala-12",
+      "checkin-senior-kamala-13",
+      "checkin-senior-kamala-14"
+    ],
+    "alerts": [
+      "0a8e7967-9879-48b3-a7dd-7c504767cb47",
+      "0c6f1c63-dc84-49a9-afbe-d4ea1ad81f4c",
+      "0e67b72b-f52f-45cf-9f55-031750326197",
+      "5d4dfc50-2aad-4e71-886a-d448858805e2",
+      "5fe4c204-09dc-4929-a9dd-ca5bc5453832",
+      "6e566410-9784-4f11-8127-881bef18d377",
+      "9424646d-668c-45a9-a4ea-69f1bff68308",
+      "alert-lakshmi-doses",
+      "alert-lakshmi-fall",
+      "alert-shivanna-mood",
+      "c113d676-134e-47d5-8f0e-d7c3e2e23381",
+      "cb074544-bb70-43c5-a695-3d0b7c76f2ad",
+      "f95c9fd7-814f-42b9-aaa2-3950c95461d0"
+    ],
+    "bookings": [
+      "210f6714-3e07-4899-9057-edfd9220367a",
+      "booking-kamala-physio",
+      "booking-lakshmi-lab",
+      "booking-shivanna-nurse"
+    ],
+    "jobs": [
+      "escalation_initial:0a8e7967-9879-48b3-a7dd-7c504767cb47",
+      "escalation_initial:0c6f1c63-dc84-49a9-afbe-d4ea1ad81f4c",
+      "escalation_initial:0e67b72b-f52f-45cf-9f55-031750326197",
+      "escalation_initial:5fe4c204-09dc-4929-a9dd-ca5bc5453832",
+      "escalation_initial:6e566410-9784-4f11-8127-881bef18d377",
+      "escalation_initial:9424646d-668c-45a9-a4ea-69f1bff68308",
+      "escalation_initial:c113d676-134e-47d5-8f0e-d7c3e2e23381",
+      "escalation_initial:cb074544-bb70-43c5-a695-3d0b7c76f2ad",
+      "escalation_initial:f95c9fd7-814f-42b9-aaa2-3950c95461d0",
+      "escalation_stage2:0a8e7967-9879-48b3-a7dd-7c504767cb47",
+      "escalation_stage2:0c6f1c63-dc84-49a9-afbe-d4ea1ad81f4c",
+      "escalation_stage2:0e67b72b-f52f-45cf-9f55-031750326197",
+      "escalation_stage2:5fe4c204-09dc-4929-a9dd-ca5bc5453832",
+      "escalation_stage2:6e566410-9784-4f11-8127-881bef18d377",
+      "escalation_stage2:9424646d-668c-45a9-a4ea-69f1bff68308",
+      "escalation_stage2:c113d676-134e-47d5-8f0e-d7c3e2e23381",
+      "escalation_stage2:cb074544-bb70-43c5-a695-3d0b7c76f2ad",
+      "escalation_stage2:f95c9fd7-814f-42b9-aaa2-3950c95461d0",
+      "escalation_stage3:0a8e7967-9879-48b3-a7dd-7c504767cb47",
+      "escalation_stage3:0c6f1c63-dc84-49a9-afbe-d4ea1ad81f4c"
+    ]
+  },
+  "auditJob": {
+    "id": "persistence-audit-1796379801527-b32cb86f",
+    "kind": "weekly_report",
+    "runAt": "2026-12-04T10:24:51.528Z",
+    "statusAtCapture": "queued",
+    "payloadContract": {
+      "familyId": "audit-no-family-persistence-audit-1796379801527-b32cb86f",
+      "week": "2026-11-30"
+    },
+    "mustBeDispatchedAfterRestart": true
+  }
+}

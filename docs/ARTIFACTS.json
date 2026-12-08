@@ -1,0 +1,25 @@
+{
+  "credit": "Design & developed by mydesignnexus — https://www.mydesignnexus.in/",
+  "generatedAt": "2026-12-04T10:38:05Z",
+  "evidenceArchive": {
+    "filename": "kaalaji-audit-evidence.zip",
+    "localDeliveryPath": "/home/ubuntu/kaalaji-delivery/kaalaji-audit-evidence.zip",
+    "managedStorageKey": "private/kaalaji-audit-evidence_cd54c9e5.zip",
+    "readerBoundary": "Private project artifact; not a public website asset or published app.",
+    "bytes": 103480266,
+    "entries": 759,
+    "sha256": "15bef9a8ab9ba38efefeeb9f6276b607be3d891b4c239adde9b14efc3e42b1ea",
+    "crcValidation": "passed",
+    "scope": "Fictional audit screenshots, existing reports and samples as packaged on 4 December 2026. Evidence dates/scopes remain authoritative; not every required state/language or final acceptance."
+  },
+  "sourceArchive": {
+    "filename": "kaalaji-source-checkpoint.zip",
+    "method": "git archive of the final accepted checkpoint; includes CREDITS.txt, source, README, DESIGN and all committed docs/ evidence. Bulk captures are separately delivered above."
+  },
+  "productFilm": {
+    "status": "not rendered",
+    "reason": "Pre-film Section 15 and 16 acceptance remains incomplete; measured preparation timeline is also out of range at 131.704 seconds.",
+    "approvedEnding": "Far away. Never out of touch."
+  },
+  "publication": "Not published; auto_publish remains false. No live URL is claimed."
+}

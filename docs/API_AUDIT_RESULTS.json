@@ -1,0 +1,343 @@
+{
+  "generatedAt": "2026-12-04T10:23:07Z",
+  "scope": "Fictional demo HTTP integration checks; no browser, restart, real voice or push delivery assertion",
+  "passed": 67,
+  "failed": 0,
+  "checks": [
+    {
+      "name": "Login priya",
+      "passed": true,
+      "detail": "200"
+    },
+    {
+      "name": "State priya",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Step-up priya",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Login arjun",
+      "passed": true,
+      "detail": "200"
+    },
+    {
+      "name": "State arjun",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Step-up arjun",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Login vikram",
+      "passed": true,
+      "detail": "200"
+    },
+    {
+      "name": "State vikram",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Step-up vikram",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Login coordinator",
+      "passed": true,
+      "detail": "200"
+    },
+    {
+      "name": "State coordinator",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Step-up coordinator",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Login lead",
+      "passed": true,
+      "detail": "200"
+    },
+    {
+      "name": "State lead",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Step-up lead",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Login vendor",
+      "passed": true,
+      "detail": "200"
+    },
+    {
+      "name": "State vendor",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Step-up vendor",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Login admin",
+      "passed": true,
+      "detail": "200"
+    },
+    {
+      "name": "State admin",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Step-up admin",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Rao family isolation",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Sharma tenant isolation",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Coordinator caseload",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Lead all seeded families",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Vendor receives no clinical collections",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Admin receives no clinical records",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Admin system denies priya",
+      "passed": true,
+      "detail": "403"
+    },
+    {
+      "name": "Admin system denies arjun",
+      "passed": true,
+      "detail": "403"
+    },
+    {
+      "name": "Admin system denies vikram",
+      "passed": true,
+      "detail": "403"
+    },
+    {
+      "name": "Admin system denies vendor",
+      "passed": true,
+      "detail": "403"
+    },
+    {
+      "name": "Member cannot add medicine",
+      "passed": true,
+      "detail": "403"
+    },
+    {
+      "name": "Cross-family update rejected",
+      "passed": true,
+      "detail": "404"
+    },
+    {
+      "name": "Family cannot globally reset demo",
+      "passed": true,
+      "detail": "403"
+    },
+    {
+      "name": "Start en",
+      "passed": true,
+      "detail": "{'callId': '67a11384-e644-47fd-885f-3390dc04389d', 'senior': {'id': 'senior-lakshmi', 'name': 'Lakshmi', 'language': 'en"
+    },
+    {
+      "name": "Full script en",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Persisted language en",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Finish en",
+      "passed": true,
+      "detail": "good"
+    },
+    {
+      "name": "Idempotent finish en",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Start hi",
+      "passed": true,
+      "detail": "{'callId': '0680f2a3-0e42-474a-b37c-96356a53bc97', 'senior': {'id': 'senior-lakshmi', 'name': 'Lakshmi', 'language': 'hi"
+    },
+    {
+      "name": "Full script hi",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Persisted language hi",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Finish hi",
+      "passed": true,
+      "detail": "good"
+    },
+    {
+      "name": "Idempotent finish hi",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Start kn",
+      "passed": true,
+      "detail": "{'callId': 'ca683331-0438-4c55-a29e-0cab76fca094', 'senior': {'id': 'senior-lakshmi', 'name': 'Lakshmi', 'language': 'kn"
+    },
+    {
+      "name": "Full script kn",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Persisted language kn",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Finish kn",
+      "passed": true,
+      "detail": "good"
+    },
+    {
+      "name": "Idempotent finish kn",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Red flag notification en",
+      "passed": true,
+      "detail": "3.412s to response after database notification insertion"
+    },
+    {
+      "name": "Emergency number en",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Acknowledge en",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Resolution note en",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Red flag notification hi",
+      "passed": true,
+      "detail": "3.398s to response after database notification insertion"
+    },
+    {
+      "name": "Emergency number hi",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Acknowledge hi",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Resolution note hi",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Red flag notification kn",
+      "passed": true,
+      "detail": "3.408s to response after database notification insertion"
+    },
+    {
+      "name": "Emergency number kn",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Acknowledge kn",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Resolution note kn",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Approved medical refusal",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Voice mood privacy reflected in API",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Coordinator restores fixture sharing",
+      "passed": true,
+      "detail": "{'id': 'senior-lakshmi', 'familyId': 'family-rao', 'name': 'Lakshmi', 'age': 74, 'area': 'Hassan', '"
+    },
+    {
+      "name": "Voice pause prevents next call",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Restore fictional pause",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Reload API reads persisted checkins",
+      "passed": true,
+      "detail": ""
+    }
+  ]
+}

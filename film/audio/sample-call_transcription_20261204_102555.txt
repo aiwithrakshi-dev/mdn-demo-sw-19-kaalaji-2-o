@@ -1,0 +1,8 @@
+[00:00.3 - 00:01.1] Good morning, Amma.
+[00:01.1 - 00:02.7] How are you feeling today?
+[00:02.7 - 00:04.3] I'm feeling good.
+[00:04.3 - 00:07.1] I've had breakfast and taken my morning tablet.
+[00:07.1 - 00:08.7] That's good to hear.
+[00:08.7 - 00:10.9] Anything you'd like me to tell Priya?
+[00:10.9 - 00:13.3] Tell her the jasmine is blooming.
+[00:13.3 - 00:15.3] Ask her to come home this weekend.

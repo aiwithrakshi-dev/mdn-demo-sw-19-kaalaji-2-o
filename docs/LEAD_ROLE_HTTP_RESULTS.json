@@ -1,0 +1,375 @@
+{
+  "credit": {
+    "name": "mydesignnexus",
+    "url": "https://www.mydesignnexus.in/",
+    "line": "Design & developed by mydesignnexus — https://www.mydesignnexus.in/"
+  },
+  "generatedAt": "2026-12-07T17:29:39.999Z",
+  "audit": {
+    "scope": "Finite resident HTTP verification for repaired KAAL-ADM-01/02 only.",
+    "residentBase": "http://127.0.0.1:3000",
+    "readinessHealthPassedBeforeFixtureSetup": true,
+    "optInConfirmationRequired": true,
+    "optInConfirmationWasSet": true,
+    "actualResidentRestAdminHandlersUsed": true,
+    "isolatedHelperRouteUsed": false,
+    "residentServerRestarted": false,
+    "bootstrapStarted": false,
+    "broadSeedOrResetRun": false,
+    "schemaChanged": false,
+    "nonFixtureFamiliesOrVendorsTargeted": false,
+    "sensitiveOrProviderActions": false,
+    "noSeniorConsentEnabled": true,
+    "noCallsOrMessagesCreated": true,
+    "noProviderSends": true
+  },
+  "authentication": {
+    "testProvisionedSessionRows": 6,
+    "rawTokensHashedBeforeStorage": true,
+    "rawTokensPersistedInReceipt": false,
+    "loginEvidence": false,
+    "note": "Sessions were directly test-provisioned using the production hashToken function; this is not login evidence."
+  },
+  "ownedFixtureCounts": {
+    "usersCreated": 6,
+    "familyCreated": 1,
+    "vendorCreated": 1
+  },
+  "cleanup": {
+    "resources": [
+      {
+        "resource": "sessions",
+        "attempted": true,
+        "rowsBefore": 6,
+        "rowsDeleted": 6,
+        "rowsRemaining": 0,
+        "complete": true
+      },
+      {
+        "resource": "vendors",
+        "attempted": true,
+        "rowsBefore": 1,
+        "rowsDeleted": 1,
+        "rowsRemaining": 0,
+        "complete": true
+      },
+      {
+        "resource": "families",
+        "attempted": true,
+        "rowsBefore": 1,
+        "rowsDeleted": 1,
+        "rowsRemaining": 0,
+        "complete": true
+      },
+      {
+        "resource": "users",
+        "attempted": true,
+        "rowsBefore": 6,
+        "rowsDeleted": 6,
+        "rowsRemaining": 0,
+        "complete": true
+      }
+    ],
+    "errors": [],
+    "allOwnedRowsRemoved": true
+  },
+  "passed": 61,
+  "failed": 0,
+  "errorType": null,
+  "checks": [
+    {
+      "name": "Resident /api/health passes before fixture setup",
+      "passed": true,
+      "httpStatus": 200
+    },
+    {
+      "name": "Opt-in LEAD_ROLE_AUDIT_CONFIRM=true is present",
+      "passed": true
+    },
+    {
+      "name": "Only six new fictional users, six test-provisioned sessions, one empty family, and one empty vendor exist in owned fixture scope",
+      "passed": true
+    },
+    {
+      "name": "Test-provisioned session rows use hashed raw tokens and are not login evidence",
+      "passed": true
+    },
+    {
+      "name": "Initial owned scope guard: coordinator target has no non-owned assigned families",
+      "passed": true
+    },
+    {
+      "name": "Lead can GET coordinator assignments and sees the owned unassigned family and coordinator",
+      "passed": true,
+      "httpStatus": 200
+    },
+    {
+      "name": "Resident REST API includes the required X-Built-By credit header",
+      "passed": true,
+      "httpStatus": 200
+    },
+    {
+      "name": "Lead coordinator-assignment GET is read-only for owned fixture state",
+      "passed": true,
+      "httpStatus": 200
+    },
+    {
+      "name": "Non-lead coordinator is denied coordinator-assignment GET without owned-state change",
+      "passed": true,
+      "httpStatus": 403
+    },
+    {
+      "name": "Non-lead platform_admin is denied coordinator-assignment GET without owned-state change",
+      "passed": true,
+      "httpStatus": 403
+    },
+    {
+      "name": "Non-lead family_admin is denied coordinator-assignment GET without owned-state change",
+      "passed": true,
+      "httpStatus": 403
+    },
+    {
+      "name": "Non-lead family_member is denied coordinator-assignment GET without owned-state change",
+      "passed": true,
+      "httpStatus": 403
+    },
+    {
+      "name": "Non-lead vendor is denied coordinator-assignment GET without owned-state change",
+      "passed": true,
+      "httpStatus": 403
+    },
+    {
+      "name": "Non-lead coordinator is denied PATCH coordinator-patch without owned-state change",
+      "passed": true,
+      "httpStatus": 403
+    },
+    {
+      "name": "Non-lead coordinator is denied PUT coordinator-put without owned-state change",
+      "passed": true,
+      "httpStatus": 403
+    },
+    {
+      "name": "Non-lead coordinator is denied PATCH assignments-patch without owned-state change",
+      "passed": true,
+      "httpStatus": 403
+    },
+    {
+      "name": "Non-lead platform_admin is denied PATCH coordinator-patch without owned-state change",
+      "passed": true,
+      "httpStatus": 403
+    },
+    {
+      "name": "Non-lead platform_admin is denied PUT coordinator-put without owned-state change",
+      "passed": true,
+      "httpStatus": 403
+    },
+    {
+      "name": "Non-lead platform_admin is denied PATCH assignments-patch without owned-state change",
+      "passed": true,
+      "httpStatus": 403
+    },
+    {
+      "name": "Non-lead family_admin is denied PATCH coordinator-patch without owned-state change",
+      "passed": true,
+      "httpStatus": 403
+    },
+    {
+      "name": "Non-lead family_admin is denied PUT coordinator-put without owned-state change",
+      "passed": true,
+      "httpStatus": 403
+    },
+    {
+      "name": "Non-lead family_admin is denied PATCH assignments-patch without owned-state change",
+      "passed": true,
+      "httpStatus": 403
+    },
+    {
+      "name": "Non-lead family_member is denied PATCH coordinator-patch without owned-state change",
+      "passed": true,
+      "httpStatus": 403
+    },
+    {
+      "name": "Non-lead family_member is denied PUT coordinator-put without owned-state change",
+      "passed": true,
+      "httpStatus": 403
+    },
+    {
+      "name": "Non-lead family_member is denied PATCH assignments-patch without owned-state change",
+      "passed": true,
+      "httpStatus": 403
+    },
+    {
+      "name": "Non-lead vendor is denied PATCH coordinator-patch without owned-state change",
+      "passed": true,
+      "httpStatus": 403
+    },
+    {
+      "name": "Non-lead vendor is denied PUT coordinator-put without owned-state change",
+      "passed": true,
+      "httpStatus": 403
+    },
+    {
+      "name": "Non-lead vendor is denied PATCH assignments-patch without owned-state change",
+      "passed": true,
+      "httpStatus": 403
+    },
+    {
+      "name": "Before lead assignment: coordinator target has no non-owned assigned families",
+      "passed": true
+    },
+    {
+      "name": "Lead assigns the owned family successfully via coordinator PATCH alias",
+      "passed": true,
+      "httpStatus": 200
+    },
+    {
+      "name": "Lead assignment reload/read-back shows the owned family assigned to the owned coordinator",
+      "passed": true,
+      "httpStatus": 200
+    },
+    {
+      "name": "Before lead PUT alias repeat: coordinator target has no non-owned assigned families",
+      "passed": true
+    },
+    {
+      "name": "Lead assignment succeeds through the coordinator PUT alias",
+      "passed": true,
+      "httpStatus": 200
+    },
+    {
+      "name": "Coordinator PUT alias reload/read-back confirms the owned assignment",
+      "passed": true,
+      "httpStatus": 200
+    },
+    {
+      "name": "Before lead unassignment: coordinator target has no non-owned assigned families",
+      "passed": true
+    },
+    {
+      "name": "Lead unassigns the owned family successfully via assignments PATCH alias",
+      "passed": true,
+      "httpStatus": 200
+    },
+    {
+      "name": "Lead unassignment reload/read-back confirms the owned family is unassigned",
+      "passed": true,
+      "httpStatus": 200
+    },
+    {
+      "name": "coordinator_lead can GET vendor list containing the owned vendor without state change",
+      "passed": true,
+      "httpStatus": 200
+    },
+    {
+      "name": "coordinator can GET vendor list containing the owned vendor without state change",
+      "passed": true,
+      "httpStatus": 200
+    },
+    {
+      "name": "Non-viewer platform_admin is denied vendor GET without owned-state change",
+      "passed": true,
+      "httpStatus": 403
+    },
+    {
+      "name": "Non-viewer family_admin is denied vendor GET without owned-state change",
+      "passed": true,
+      "httpStatus": 403
+    },
+    {
+      "name": "Non-viewer family_member is denied vendor GET without owned-state change",
+      "passed": true,
+      "httpStatus": 403
+    },
+    {
+      "name": "Non-viewer vendor is denied vendor GET without owned-state change",
+      "passed": true,
+      "httpStatus": 403
+    },
+    {
+      "name": "Non-lead coordinator cannot verify the owned vendor and owned state is unchanged",
+      "passed": true,
+      "httpStatus": 403
+    },
+    {
+      "name": "Non-lead platform_admin cannot verify the owned vendor and owned state is unchanged",
+      "passed": true,
+      "httpStatus": 403
+    },
+    {
+      "name": "Non-lead family_admin cannot verify the owned vendor and owned state is unchanged",
+      "passed": true,
+      "httpStatus": 403
+    },
+    {
+      "name": "Non-lead family_member cannot verify the owned vendor and owned state is unchanged",
+      "passed": true,
+      "httpStatus": 403
+    },
+    {
+      "name": "Non-lead vendor cannot verify the owned vendor and owned state is unchanged",
+      "passed": true,
+      "httpStatus": 403
+    },
+    {
+      "name": "Lead verifies the owned vendor successfully",
+      "passed": true,
+      "httpStatus": 200
+    },
+    {
+      "name": "Non-lead coordinator cannot unverify the owned vendor and owned state is unchanged",
+      "passed": true,
+      "httpStatus": 403
+    },
+    {
+      "name": "Non-lead platform_admin cannot unverify the owned vendor and owned state is unchanged",
+      "passed": true,
+      "httpStatus": 403
+    },
+    {
+      "name": "Non-lead family_admin cannot unverify the owned vendor and owned state is unchanged",
+      "passed": true,
+      "httpStatus": 403
+    },
+    {
+      "name": "Non-lead family_member cannot unverify the owned vendor and owned state is unchanged",
+      "passed": true,
+      "httpStatus": 403
+    },
+    {
+      "name": "Non-lead vendor cannot unverify the owned vendor and owned state is unchanged",
+      "passed": true,
+      "httpStatus": 403
+    },
+    {
+      "name": "Lead unverifies the owned vendor successfully",
+      "passed": true,
+      "httpStatus": 200
+    },
+    {
+      "name": "Lead vendor verification returns 404 for a nonexistent owned-prefix vendor ID without state change",
+      "passed": true,
+      "httpStatus": 404
+    },
+    {
+      "name": "Cleanup sessions removes every owned row",
+      "passed": true
+    },
+    {
+      "name": "Cleanup vendors removes every owned row",
+      "passed": true
+    },
+    {
+      "name": "Cleanup families removes every owned row",
+      "passed": true
+    },
+    {
+      "name": "Cleanup users removes every owned row",
+      "passed": true
+    },
+    {
+      "name": "Managed database pool closes after owned-row cleanup",
+      "passed": true
+    }
+  ],
+  "dbPoolClosed": true
+}

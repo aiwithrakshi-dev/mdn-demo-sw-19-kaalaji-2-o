@@ -1,0 +1,80 @@
+/*! Kaalaji · Design & developed by mydesignnexus — https://www.mydesignnexus.in/ */
+:root {
+  --bg: #faf7f1;
+  --surface: #ffffff;
+  --surface-2: #f0ece3;
+  --line: #ded8cc;
+  --ink: #171a18;
+  --ink-2: #5c625e;
+  --primary: #3e6b57;
+  --on-primary: #ffffff;
+  --urgent: #b42318;
+  --high: #c2410c;
+  --watch: #a16207;
+  --info: #2f5e9e;
+  --mood-good: #3e6b57;
+  --mood-low: #55606f;
+  --sage-soft: #e8eee6;
+  --window: #e9c880;
+  --roof: #a86b53;
+  --scrim: rgba(17, 20, 18, 0.55);
+  --shadow-1:
+    0 1px 1px rgba(0, 0, 0, 0.06), 0 3px 3px -1.5px rgba(0, 0, 0, 0.06),
+    0 6px 6px -3px rgba(0, 0, 0, 0.06), 0 12px 12px -6px rgba(0, 0, 0, 0.06);
+  --shadow-2:
+    0 2.8px 2.2px rgba(0, 0, 0, 0.034), 0 6.7px 5.3px rgba(0, 0, 0, 0.048),
+    0 12.5px 10px rgba(0, 0, 0, 0.06), 0 22.3px 17.9px rgba(0, 0, 0, 0.072);
+  --display: clamp(40px, 4.6vw, 60px);
+  --h1: 28px;
+  --h2: 22px;
+  --h3: 18px;
+  --body: 17px;
+  --body-sm: 14px;
+  --label: 13px;
+  --figure: 40px;
+  --s1: 4px;
+  --s2: 8px;
+  --s3: 12px;
+  --s4: 16px;
+  --s5: 20px;
+  --s6: 24px;
+  --s8: 32px;
+  --s10: 40px;
+  --s14: 56px;
+  --s20: 80px;
+  --r1: 8px;
+  --r2: 14px;
+  --r3: 20px;
+  --background: var(--bg);
+  --foreground: var(--ink);
+  --border: var(--line);
+  --card: var(--surface);
+  --card-foreground: var(--ink);
+  --popover: var(--surface);
+  --popover-foreground: var(--ink);
+  --primary-foreground: var(--on-primary);
+  --muted: var(--surface-2);
+  --muted-foreground: var(--ink-2);
+  --accent: var(--surface-2);
+  --accent-foreground: var(--ink);
+  --ring: var(--primary);
+  --input: var(--line);
+  --radius: var(--r2);
+}
+.dark {
+  --bg: #111412;
+  --surface: #191d1b;
+  --surface-2: #212623;
+  --line: #2e3430;
+  --ink: #ecede9;
+  --ink-2: #a6aca7;
+  --primary: #8cc7ae;
+  --on-primary: #0c241a;
+  --urgent: #f47067;
+  --high: #fb923c;
+  --watch: #facc15;
+  --info: #86aeea;
+  --mood-good: #8cc7ae;
+  --mood-low: #aab3c0;
+  --sage-soft: #212d25;
+}

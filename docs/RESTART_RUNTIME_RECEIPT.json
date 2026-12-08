@@ -1,0 +1,14 @@
+{
+  "source": "webdev.config POST runtime/dev-commands; name=web, action=restart",
+  "observedAt": "2026-12-04T10:23:46.140Z",
+  "projectDir": "/home/ubuntu/kaalaji",
+  "beforeGeneration": 5,
+  "afterGeneration": 6,
+  "afterPid": 42871,
+  "state": "running",
+  "portListening": true,
+  "auditCaptureAt": "2026-12-04T10:23:21.527Z",
+  "auditJobRunAt": "2026-12-04T10:24:51.528Z",
+  "restartBeforeAuditJobDue": true,
+  "scope": "Managed app process restart only. SQL row and harmless queue-worker evidence are reported separately; no actual parent call or device delivery is asserted."
+}

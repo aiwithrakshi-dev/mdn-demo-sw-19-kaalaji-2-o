@@ -1,0 +1,83 @@
+{
+  "generatedAt": "2026-12-04T09:53:42Z",
+  "scope": "Six three-language keypad call flows, existing-prescription step-up/reload, read-only member controls. No actual voice/device or full click crawler.",
+  "passed": 15,
+  "failed": 0,
+  "checks": [
+    {
+      "name": "Browser start en 390",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Browser full keypad save en 390",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Browser start hi 390",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Browser full keypad save hi 390",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Browser start kn 390",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Browser full keypad save kn 390",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Browser start en 1440",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Browser full keypad save en 1440",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Browser start hi 1440",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Browser full keypad save hi 1440",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Browser start kn 1440",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Browser full keypad save kn 1440",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Sensitive UI asks for password",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Medicine form retries after password and reloads",
+      "passed": true,
+      "detail": "Existing fictional prescription saved unchanged"
+    },
+    {
+      "name": "Read-only member has no medicine write controls",
+      "passed": true,
+      "detail": ""
+    }
+  ]
+}

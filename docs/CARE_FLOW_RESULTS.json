@@ -1,0 +1,103 @@
+{
+  "generatedAt": "2026-12-04T10:29:20Z",
+  "scope": "Fictional care HTTP flow, sequential invitation/reset single-use; no actual visit, browser click or reminder-call assertion",
+  "passed": 18,
+  "failed": 0,
+  "created": {
+    "needId": "290b38f0-ee86-4451-97fc-2ad9679f0710",
+    "bookingId": "3779336e-b0ca-4088-a92c-920ab8cf6162",
+    "inviteEmail": "audit-f7838bc1a8e4@raofamily.demo"
+  },
+  "checks": [
+    {
+      "name": "Family request stored",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Unverified vendor cannot be booked",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Coordinator creates verified booking",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Reload shows booked need",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Family cannot accept as vendor",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Other tenant cannot update booking",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Owning vendor accepts",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Completion without note rejected",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Vendor completes with person note",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Family reload reads completion",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Vendor cannot update other provider",
+      "passed": true,
+      "detail": "HTTP 404; strict not-found parity pending if 403"
+    },
+    {
+      "name": "Family invite creates demo link",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Invite creates scoped member",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Sequential invite replay rejected",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Demo reset link returned honestly",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Password reset succeeds for audit member",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Sequential reset replay rejected",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Reset credential signs in",
+      "passed": true,
+      "detail": ""
+    }
+  ]
+}
