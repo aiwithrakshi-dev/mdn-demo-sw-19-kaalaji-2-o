@@ -5,8 +5,9 @@
 | | |
 |---|---|
 | Demo number | MDN-DEMO-SW-19 |
-| Live demo | https://drive.google.com/file/d/1pM3PJjWyR7zqAtOz4J8Cr0S7_Yt9lAA8/view?usp=sharing |
-| Prompt | https://drive.google.com/file/d/1emff-dVj37ehgxdKtgZU6GqAf3mclR2V/view?usp=sharing |
+| Live demo | https://kaalaji-jeohycdz.manus.space/ |
+| Prompt | https://drive.google.com/file/d/1pM3PJjWyR7zqAtOz4J8Cr0S7_Yt9lAA8/view?usp=sharing |
+| Source archive | https://drive.google.com/file/d/1emff-dVj37ehgxdKtgZU6GqAf3mclR2V/view?usp=sharing |
 | Platform | manus.im |
 | Developer | Rakshith |
 | Licence | [MIT](LICENSE) |
